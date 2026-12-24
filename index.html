@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#123f42">
+<meta name="robots" content="noindex, nofollow">
+
+<meta name="description" content="《护理营养学实习与学习指导》单选题练习：按章节刷题、即时判题、错题集重做。">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>护理营养学 · 单选题练习</title>
+<style>
+  :root{
+    --bg:#f4f1e8;
+    --paper:#fffdf7;
+    --paper-2:#faf7ef;
+    --ink:#1c2a2a;
+    --ink-2:#3e4e4b;
+    --muted:#78837f;
+    --line:#e6dfd0;
+    --brand:#123f42;
+    --brand-2:#1d5753;
+    --brand-3:#2e7a6a;
+    --accent:#d7773e;
+    --accent-2:#eb9b63;
+    --accent-soft:#f8e7d8;
+    --good:#1e7f57;
+    --good-bg:#e9f6ee;
+    --good-line:#b8e0c8;
+    --bad:#c4473a;
+    --bad-bg:#fcecea;
+    --bad-line:#f2c1ba;
+    --shadow:0 12px 34px rgba(23,43,40,.09);
+    --shadow-sm:0 5px 16px rgba(23,43,40,.06);
+    --radius:24px;
+  }
+
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    min-height:100vh;
+    color:var(--ink);
+    background-color:var(--bg);
+    background-image:
+      radial-gradient(circle at 8% -4%, rgba(215,119,62,.10), transparent 34%),
+      radial-gradient(circle at 96% 10%, rgba(46,122,106,.09), transparent 30%),
+      repeating-linear-gradient(0deg, rgba(28,42,42,.015) 0 1px, transparent 1px 4px);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  button{
+    appearance:none;
+    -webkit-appearance:none;
+    border:0;
+    padding:0;
+    margin:0;
+    background:none;
+    color:inherit;
+    font:inherit;
+    cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+  }
+  button:focus-visible,a:focus-visible{outline:3px solid rgba(215,119,62,.55);outline-offset:3px;}
+  .app{width:100%;max-width:720px;min-height:100vh;margin:0 auto;}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky;
+    top:0;
+    z-index:50;
+    padding:calc(10px + env(safe-area-inset-top)) 16px 10px;
+    background:rgba(244,241,232,.88);
+    -webkit-backdrop-filter:blur(16px);
+    backdrop-filter:blur(16px);
+    border-bottom:1px solid rgba(230,223,208,.72);
+  }
+  .topbar-inner{
+    display:flex;
+    align-items:center;
+    gap:11px;
+    min-height:40px;
+    max-width:688px;
+    margin:0 auto;
+  }
+  .brand{display:flex;align-items:center;gap:10px;min-width:0;}
+  .brand-mark{
+    width:38px;height:38px;flex:0 0 auto;border-radius:12px;
+    display:grid;place-items:center;
+    color:#fff;background:linear-gradient(145deg,var(--brand-3),var(--brand));
+    box-shadow:0 6px 14px rgba(18,63,66,.24);
+  }
+  .brand-text{display:flex;flex-direction:column;line-height:1.22;min-width:0;}
+  .brand-text strong{font-size:15px;letter-spacing:.02em;font-weight:800;}
+  .brand-text span{font-size:10.5px;color:var(--muted);letter-spacing:.02em;margin-top:2px;}
+  .top-pill{
+    margin-left:auto;flex:0 0 auto;font-size:10.5px;font-weight:700;color:var(--brand);
+    background:#eaf2ed;border:1px solid #dce8e0;border-radius:999px;padding:5px 9px;
+    letter-spacing:.03em;
+  }
+  .back-btn{
+    width:38px;height:38px;flex:0 0 auto;border-radius:12px;border:1px solid var(--line);
+    display:grid;place-items:center;background:var(--paper);color:var(--brand);
+    box-shadow:var(--shadow-sm);
+    transition:transform .15s ease,background .15s ease;
+  }
+  .back-btn:active{transform:scale(.94);background:#f0ece2;}
+  .page-title{
+    flex:1;min-width:0;font-size:14px;font-weight:800;white-space:nowrap;
+    overflow:hidden;text-overflow:ellipsis;letter-spacing:.01em;
+  }
+  .topbar-side{flex:0 0 auto;font-size:10.5px;color:var(--muted);font-weight:600;}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:50px;padding:13px 16px;border-radius:16px;
+    font-size:15px;font-weight:800;line-height:1.2;
+    transition:transform .15s ease,box-shadow .15s ease,background .15s ease,opacity .15s ease;
+  }
+  .btn:active{transform:translateY(1px) scale(.992);}
+  .btn-primary{
+    color:#fff;background:linear-gradient(135deg,var(--brand-2),var(--brand));
+    box-shadow:0 10px 22px rgba(18,63,66,.21);
+  }
+  .btn-accent{
+    color:#fff;background:linear-gradient(135deg,var(--accent),#c96630);
+    box-shadow:0 10px 22px rgba(201,102,48,.23);
+  }
+  .btn-ghost{
+    color:var(--brand);background:var(--paper);border:1px solid var(--line);
+    box-shadow:var(--shadow-sm);
+  }
+  .btn-soft{
+    color:var(--brand);background:#eaf2ed;border:1px solid #dce8e0;
+  }
+  .btn[disabled]{opacity:.45;pointer-events:none;box-shadow:none;}
+  .btn-wide{width:100%;}
+  .btn svg{flex:0 0 auto;}
+
+  /* ---------- home ---------- */
+  .home{padding:17px 16px calc(42px + env(safe-area-inset-bottom));}
+  .hero{
+    position:relative;overflow:hidden;border-radius:28px;
+    padding:21px 20px 18px;color:#fff;
+    background:
+      radial-gradient(125% 130% at 100% 0%, rgba(235,155,99,.40) 0%, transparent 45%),
+      linear-gradient(138deg,#0e3539 0%,#16494a 52%,#20655a 100%);
+    box-shadow:0 18px 40px rgba(16,53,54,.25);
+  }
+  .hero::after{
+    content:"";position:absolute;right:-52px;bottom:-74px;width:210px;height:210px;border-radius:50%;
+    border:1px solid rgba(255,255,255,.13);
+    box-shadow:0 0 0 28px rgba(255,255,255,.045), 0 0 0 56px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-top{position:relative;z-index:1;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;}
+  .hero-kicker{
+    margin:0 0 9px;font-size:10.5px;font-weight:700;letter-spacing:.16em;
+    color:rgba(255,255,255,.58);text-transform:uppercase;
+  }
+  .hero h1{
+    margin:0;font-family:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun",serif;
+    font-size:clamp(29px,8.4vw,40px);line-height:1.18;font-weight:700;letter-spacing:.015em;
+  }
+  .hero h1 em{font-style:normal;color:#f2bd93;}
+  .hero-sub{margin:10px 0 0;font-size:12.5px;line-height:1.65;color:rgba(255,255,255,.68);max-width:250px;}
+  .ring{
+    --p:0;width:86px;height:86px;flex:0 0 auto;border-radius:50%;
+    display:grid;place-items:center;position:relative;
+    background:conic-gradient(#f0b28a calc(var(--p)*1%), rgba(255,255,255,.16) 0);
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);
+  }
+  .ring::before{content:"";position:absolute;inset:6px;border-radius:50%;background:#16494a;}
+  .ring-inner{position:relative;z-index:1;text-align:center;line-height:1;}
+  .ring-inner b{display:block;font-family:Georgia,"Times New Roman",serif;font-size:21px;font-weight:700;}
+  .ring-inner span{display:block;margin-top:4px;font-size:9px;letter-spacing:.07em;color:rgba(255,255,255,.62);}
+  .hero-stats{
+    position:relative;z-index:1;margin-top:19px;padding-top:15px;
+    border-top:1px solid rgba(255,255,255,.14);
+    display:grid;grid-template-columns:repeat(3,1fr);
+  }
+  .hero-stat{padding:0 11px;border-left:1px solid rgba(255,255,255,.13);min-width:0;}
+  .hero-stat:first-child{padding-left:0;border-left:0;}
+  .hero-stat b{display:block;font-size:18px;font-weight:800;letter-spacing:.01em;white-space:nowrap;}
+  .hero-stat b small{font-size:11px;font-weight:600;color:rgba(255,255,255,.58);margin-left:2px;}
+  .hero-stat span{display:block;margin-top:4px;font-size:10.5px;color:rgba(255,255,255,.58);letter-spacing:.03em;}
+  .quick{display:grid;grid-template-columns:1.12fr .88fr;gap:10px;margin-top:13px;}
+  .quick .btn{min-height:52px;padding-left:12px;padding-right:12px;font-size:14px;}
+  .badge{
+    display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;
+    border-radius:999px;background:var(--accent-soft);color:#a94f1d;font-size:11px;font-weight:800;
+    line-height:1;
+  }
+  .btn-primary .badge,.btn-ghost .badge{background:#fff;color:var(--accent);}
+  .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:25px 2px 11px;}
+  .section-head h2{
+    margin:0;font-family:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun",serif;
+    font-size:22px;font-weight:700;letter-spacing:.01em;
+  }
+  .section-head span{font-size:11.5px;color:var(--muted);white-space:nowrap;}
+  .chapter-list{display:flex;flex-direction:column;gap:9px;}
+  .chapter-card{
+    width:100%;display:flex;align-items:center;gap:12px;text-align:left;
+    background:var(--paper);border:1px solid var(--line);border-radius:18px;
+    padding:12px 13px;box-shadow:var(--shadow-sm);
+    transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;
+  }
+  .chapter-card:active{transform:scale(.993);}
+  .chapter-card.is-complete{border-color:#d9e8de;}
+  .ch-num{
+    width:44px;height:44px;flex:0 0 auto;border-radius:14px;display:grid;place-items:center;
+    background:#edf4ef;color:var(--brand);font-size:16px;font-weight:800;
+    font-family:Georgia,"Times New Roman",serif;
+  }
+  .chapter-card.is-complete .ch-num{background:var(--good-bg);color:var(--good);}
+  .ch-main{flex:1;min-width:0;}
+  .ch-title{font-size:14.5px;line-height:1.35;font-weight:800;margin-bottom:3px;letter-spacing:.005em;}
+  .ch-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:11px;color:var(--muted);line-height:1.4;}
+  .dot{width:3px;height:3px;border-radius:50%;background:#cbc4b5;flex:0 0 auto;}
+  .ch-progress{height:4px;border-radius:999px;background:#ede8dc;overflow:hidden;margin-top:8px;}
+  .ch-progress i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--brand-3),var(--good));}
+  .ch-side{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-end;gap:7px;}
+  .ch-action{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-height:26px;padding:4px 9px;border-radius:999px;
+    background:#edf4ef;color:var(--brand);font-size:10.5px;font-weight:800;white-space:nowrap;
+  }
+  .chapter-card.is-progress .ch-action{background:var(--accent-soft);color:#a95a27;}
+  .chapter-card.is-complete .ch-action{background:var(--good-bg);color:var(--good);}
+  .footnote{margin:24px 3px 0;font-size:11px;line-height:1.75;color:#8c938d;}
+  .footnote strong{color:var(--ink-2);font-weight:700;}
+  .footnote p{margin:0 0 9px;}
+  .text-btn{
+    display:inline-flex;align-items:center;gap:5px;padding:2px 0;color:#8c6a55;
+    font-size:11px;font-weight:700;text-decoration:underline;text-underline-offset:3px;
+  }
+  .footnote-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+
+  /* ---------- quiz ---------- */
+  .quiz{padding:15px 16px calc(132px + env(safe-area-inset-bottom));}
+  .quiz-head{display:flex;align-items:center;gap:10px;margin:0 2px 12px;}
+  .quiz-label{font-size:10.5px;font-weight:800;letter-spacing:.11em;color:var(--muted);white-space:nowrap;}
+  .quiz-progress{height:6px;flex:1;border-radius:999px;background:#e9e3d6;overflow:hidden;}
+  .quiz-progress i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--brand-3),var(--accent-2));transition:width .3s ease;}
+  .quiz-count{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;}
+  .question-card{
+    background:var(--paper);border:1px solid var(--line);border-radius:26px;
+    padding:19px 17px 17px;box-shadow:var(--shadow);
+  }
+  .q-meta{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:12px;}
+  .q-num{
+    display:inline-flex;align-items:center;justify-content:center;min-height:25px;
+    padding:3px 9px;border-radius:999px;background:#edf4ef;color:var(--brand);
+    font-size:11px;font-weight:800;letter-spacing:.02em;
+  }
+  .q-tag{
+    display:inline-flex;align-items:center;min-height:25px;padding:3px 8px;border-radius:999px;
+    background:var(--accent-soft);color:#a55120;font-size:10.5px;font-weight:800;
+  }
+  .q-page{margin-left:auto;font-size:10.5px;color:var(--muted);white-space:nowrap;}
+  .q-stem{
+    margin:0 0 16px;font-size:clamp(16.5px,4.5vw,19px);line-height:1.72;
+    font-weight:650;letter-spacing:.005em;color:var(--ink);
+    overflow-wrap:anywhere;
+  }
+  .options{display:flex;flex-direction:column;gap:9px;}
+  .option{
+    position:relative;display:flex;align-items:flex-start;gap:11px;
+    width:100%;min-height:52px;padding:11px 12px;text-align:left;
+    background:#fffdf9;border:1.5px solid var(--line);border-radius:15px;
+    color:var(--ink);font-size:15px;line-height:1.58;
+    transition:border-color .18s ease,background .18s ease,opacity .18s ease,transform .12s ease;
+  }
+  .option:not([disabled]):active{transform:scale(.996);}
+  .option[disabled]{cursor:default;}
+  .opt-letter{
+    width:27px;height:27px;flex:0 0 auto;margin-top:1px;border-radius:9px;
+    display:grid;place-items:center;background:#f6f1e6;border:1px solid #dcd4c4;
+    color:#53605b;font-family:Georgia,"Times New Roman",serif;font-size:12.5px;font-weight:800;
+    transition:background .18s ease,border-color .18s ease,color .18s ease;
+  }
+  .opt-text{flex:1;padding-top:1px;overflow-wrap:anywhere;}
+  .option.is-correct{border-color:var(--good-line);background:var(--good-bg);color:#144c35;padding-right:38px;}
+  .option.is-correct .opt-letter{background:var(--good);border-color:var(--good);color:#fff;}
+  .option.is-wrong{border-color:var(--bad-line);background:var(--bad-bg);color:#7e2a22;padding-right:38px;}
+  .option.is-wrong .opt-letter{background:var(--bad);border-color:var(--bad);color:#fff;}
+  .option.is-dim{opacity:.48;}
+  .option.is-correct::after{
+    content:"✓";position:absolute;right:13px;top:12px;width:22px;height:22px;
+    display:grid;place-items:center;border-radius:50%;background:var(--good);color:#fff;
+    font-size:13px;font-weight:900;line-height:1;
+  }
+  .option.is-wrong::after{
+    content:"✕";position:absolute;right:13px;top:12px;width:22px;height:22px;
+    display:grid;place-items:center;border-radius:50%;background:var(--bad);color:#fff;
+    font-size:12px;font-weight:900;line-height:1;
+  }
+  .feedback{
+    margin-top:17px;padding:15px;border-radius:18px;border:1px solid var(--good-line);
+    background:var(--good-bg);animation:rise .28s ease both;
+    scroll-margin-top:78px;scroll-margin-bottom:128px;
+  }
+  .feedback.is-bad{background:var(--bad-bg);border-color:var(--bad-line);}
+  .feedback-head{display:flex;align-items:center;gap:10px;}
+  .verdict-icon{
+    width:34px;height:34px;flex:0 0 auto;border-radius:50%;display:grid;place-items:center;
+    background:var(--good);color:#fff;font-size:18px;font-weight:900;line-height:1;
+  }
+  .feedback.is-bad .verdict-icon{background:var(--bad);}
+  .verdict-title{margin:0;font-size:15.5px;font-weight:800;color:var(--good);line-height:1.35;}
+  .feedback.is-bad .verdict-title{color:var(--bad);}
+  .verdict-sub{margin:3px 0 0;font-size:11.5px;line-height:1.55;color:var(--ink-2);}
+  .answer-key{
+    display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+    margin-top:12px;padding:10px 11px;border-radius:12px;
+    background:rgba(255,255,255,.66);border:1px solid rgba(255,255,255,.7);
+  }
+  .answer-key .label{font-size:10.5px;font-weight:700;letter-spacing:.06em;color:var(--muted);}
+  .answer-key .letter{
+    display:grid;place-items:center;width:25px;height:25px;border-radius:7px;
+    background:var(--brand);color:#fff;font-family:Georgia,"Times New Roman",serif;
+    font-size:12px;font-weight:800;
+  }
+  .answer-key .opt{font-size:13.5px;font-weight:800;color:var(--ink);line-height:1.45;}
+  .analysis{margin-top:13px;}
+  .analysis h3{
+    margin:0 0 7px;font-size:10.5px;font-weight:800;letter-spacing:.13em;
+    color:var(--muted);text-transform:uppercase;
+  }
+  .analysis .analysis-source{margin:-3px 0 7px;}
+  .analysis blockquote{
+    margin:0;padding:2px 0 2px 11px;border-left:3px solid var(--accent);
+    font-size:14px;line-height:1.78;color:var(--ink-2);white-space:pre-wrap;overflow-wrap:anywhere;
+  }
+  .analysis cite{display:block;margin-top:7px;font-size:10.5px;font-style:normal;color:var(--muted);line-height:1.5;}
+  .no-analysis{
+    margin:0;padding:10px 11px;border-radius:11px;background:rgba(255,255,255,.54);
+    font-size:12px;line-height:1.7;color:var(--muted);
+  }
+  .bottom-bar{
+    position:fixed;left:0;right:0;bottom:0;z-index:40;
+    padding:18px 16px calc(11px + env(safe-area-inset-bottom));
+    background:linear-gradient(to top, var(--bg) 62%, rgba(244,241,232,0));
+    pointer-events:none;
+  }
+  .bottom-bar-inner{max-width:688px;margin:0 auto;pointer-events:auto;}
+  .bottom-bar .btn{min-height:52px;}
+
+  /* ---------- result ---------- */
+  .result{padding:17px 16px calc(42px + env(safe-area-inset-bottom));}
+  .result-hero{
+    position:relative;overflow:hidden;background:var(--paper);border:1px solid var(--line);
+    border-radius:26px;padding:21px 18px 18px;text-align:center;box-shadow:var(--shadow);
+  }
+  .result-hero::before{
+    content:"";position:absolute;left:50%;top:-130px;width:300px;height:300px;border-radius:50%;
+    transform:translateX(-50%);
+    background:radial-gradient(circle, rgba(215,119,62,.13), transparent 64%);
+    pointer-events:none;
+  }
+  .result-ring{
+    --p:0;width:132px;height:132px;margin:2px auto 14px;border-radius:50%;position:relative;
+    display:grid;place-items:center;background:conic-gradient(var(--brand-3) calc(var(--p)*1%), #ebe5d8 0);
+    box-shadow:inset 0 0 0 1px rgba(18,63,66,.05);
+  }
+  .result-ring::before{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--paper);}
+  .result-ring-inner{position:relative;z-index:1;text-align:center;line-height:1;}
+  .result-ring-inner b{display:block;font-family:Georgia,"Times New Roman",serif;font-size:34px;font-weight:700;color:var(--brand);}
+  .result-ring-inner span{display:block;margin-top:6px;font-size:10px;letter-spacing:.06em;color:var(--muted);}
+  .result-kicker{margin:0 0 5px;font-size:10.5px;letter-spacing:.14em;font-weight:800;color:var(--accent);text-transform:uppercase;}
+  .result h1{
+    margin:0;font-family:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun",serif;
+    font-size:clamp(25px,7.4vw,34px);line-height:1.25;font-weight:700;
+  }
+  .result-sub{margin:9px auto 0;max-width:330px;font-size:12.5px;line-height:1.7;color:var(--muted);}
+  .result-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px;}
+  .result-stat{background:var(--paper-2);border:1px solid #eee7d8;border-radius:14px;padding:11px 6px;text-align:center;}
+  .result-stat b{display:block;font-size:21px;font-weight:800;line-height:1.2;font-family:Georgia,"Times New Roman",serif;}
+  .result-stat span{display:block;margin-top:4px;font-size:10.5px;color:var(--muted);}
+  .result-actions{display:flex;flex-direction:column;gap:9px;margin-top:16px;}
+  .result-actions .btn{min-height:50px;}
+  .result-link-wrap{text-align:center;margin-top:5px;}
+  .result-link{display:inline-flex;align-items:center;gap:5px;padding:8px 6px;color:var(--muted);font-size:12px;font-weight:700;}
+  .wrong-section{margin-top:23px;}
+  .wrong-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 2px 10px;}
+  .wrong-head h2{
+    margin:0;font-family:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun",serif;
+    font-size:20px;font-weight:700;
+  }
+  .wrong-head span{font-size:11px;color:var(--muted);}
+  .wrong-list{display:flex;flex-direction:column;gap:8px;}
+  .wrong-item{
+    background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--bad);
+    border-radius:14px;padding:11px 12px;text-align:left;
+  }
+  .wrong-item-top{display:flex;align-items:center;gap:7px;margin-bottom:5px;}
+  .wrong-item-num{font-size:10.5px;font-weight:800;color:var(--bad);}
+  .wrong-item-page{margin-left:auto;font-size:10px;color:var(--muted);}
+  .wrong-item-stem{font-size:13px;line-height:1.65;font-weight:600;color:var(--ink);}
+  .wrong-item-ans{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:7px;font-size:11px;color:var(--muted);}
+  .answer-chip{display:inline-flex;align-items:center;gap:4px;padding:3px 7px;border-radius:999px;font-size:10.5px;font-weight:800;}
+  .answer-chip.wrong{background:var(--bad-bg);color:var(--bad);}
+  .answer-chip.right{background:var(--good-bg);color:var(--good);}
+
+  /* ---------- toast ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));z-index:100;
+    transform:translateX(-50%) translateY(8px);opacity:0;pointer-events:none;
+    background:rgba(25,40,39,.92);color:#fff;font-size:12.5px;line-height:1.4;
+    padding:10px 14px;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.18);
+    transition:opacity .2s ease,transform .2s ease;max-width:calc(100vw - 40px);text-align:center;
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+  .reveal{animation:rise .28s ease both;}
+  @keyframes rise{from{opacity:0;transform:translateY(9px);}to{opacity:1;transform:translateY(0);}}
+
+  @media (min-width:560px){
+    .home{padding-left:22px;padding-right:22px;}
+    .quiz{padding-left:22px;padding-right:22px;}
+    .result{padding-left:22px;padding-right:22px;}
+    .hero{padding:25px 25px 21px;}
+    .hero-sub{max-width:330px;}
+    .question-card{padding:23px 22px 21px;}
+    .options{gap:10px;}
+    .option{padding:13px 14px;font-size:15.5px;}
+  }
+  @media (max-width:360px){
+    .hero{padding:18px 17px 16px;}
+    .hero-top{gap:12px;}
+    .hero-kicker{font-size:9px;letter-spacing:.1em;white-space:nowrap;}
+    .hero h1{font-size:26px;}
+    .hero-sub{font-size:11.5px;max-width:none;}
+    .ring{width:72px;height:72px;}
+    .ring::before{inset:5px;}
+    .ring-inner b{font-size:18px;}
+    .ring-inner span{font-size:8px;}
+    .hero-stat b{font-size:16px;}
+    .quick .btn{font-size:13px;padding-left:10px;padding-right:10px;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important;}
+  }
+</style>
+</head>
+<body>
+<div id="app" class="app"></div>
+<script>
+const CHAPTERS = [{"id": "ch00", "num": "", "name": "绪论", "title": "绪论", "count": 4, "answerKeyPage": 39}, {"id": "ch01", "num": "1", "name": "宏量营养素和能量", "title": "第1章 宏量营养素和能量", "count": 20, "answerKeyPage": 43}, {"id": "ch02", "num": "2", "name": "微量营养素与水", "title": "第2章 微量营养素与水", "count": 28, "answerKeyPage": 48}, {"id": "ch03", "num": "3", "name": "食物中的生物活性成分、肠道菌群", "title": "第3章 食物中的生物活性成分、肠道菌群", "count": 10, "answerKeyPage": 53}, {"id": "ch04", "num": "4", "name": "各类食物的营养价值", "title": "第4章 各类食物的营养价值", "count": 9, "answerKeyPage": 57}, {"id": "ch05", "num": "5", "name": "不同生理阶段的营养", "title": "第5章 不同生理阶段的营养", "count": 20, "answerKeyPage": 61}, {"id": "ch06", "num": "6", "name": "营养教育在护理中的应用", "title": "第6章 营养教育在护理中的应用", "count": 10, "answerKeyPage": 64}, {"id": "ch07", "num": "7", "name": "住院病人的营养调查及营养评价", "title": "第7章 住院病人的营养调查及营养评价", "count": 7, "answerKeyPage": 67}, {"id": "ch08", "num": "8", "name": "医院膳食", "title": "第8章 医院膳食", "count": 24, "answerKeyPage": 71}, {"id": "ch09", "num": "9", "name": "营养支持", "title": "第9章 营养支持", "count": 10, "answerKeyPage": 75}, {"id": "ch10", "num": "10", "name": "食物与药物的相互作用", "title": "第10章 食物与药物的相互作用", "count": 5, "answerKeyPage": 79}, {"id": "ch11", "num": "11", "name": "营养与烧伤患者", "title": "第11章 营养与烧伤患者", "count": 3, "answerKeyPage": 81}, {"id": "ch12", "num": "12", "name": "营养与手术和短肠综合征", "title": "第12章 营养与手术和短肠综合征", "count": 4, "answerKeyPage": 85}, {"id": "ch13", "num": "13", "name": "营养与呼吸系统疾病", "title": "第13章 营养与呼吸系统疾病", "count": 3, "answerKeyPage": 88}, {"id": "ch14", "num": "14", "name": "营养与循环系统疾病", "title": "第14章 营养与循环系统疾病", "count": 7, "answerKeyPage": 92}, {"id": "ch15", "num": "15", "name": "营养与消化道疾病", "title": "第15章 营养与消化道疾病", "count": 16, "answerKeyPage": 97}, {"id": "ch16", "num": "16", "name": "营养与肝胆胰疾病", "title": "第16章 营养与肝胆胰疾病", "count": 3, "answerKeyPage": 100}, {"id": "ch17", "num": "17", "name": "营养与肾脏疾病", "title": "第17章 营养与肾脏疾病", "count": 4, "answerKeyPage": 102}, {"id": "ch18", "num": "18", "name": "营养与代谢性疾病", "title": "第18章 营养与代谢性疾病", "count": 14, "answerKeyPage": 108}, {"id": "ch19", "num": "19", "name": "营养与癌症", "title": "第19章 营养与癌症", "count": 10, "answerKeyPage": 112}, {"id": "ch20", "num": "20", "name": "营养与血液系统疾病", "title": "第20章 营养与血液系统疾病", "count": 1, "answerKeyPage": 116}];
+const QUESTIONS = [{"id": "ch00-1", "chapter": "绪论", "number": "1", "stem": "为了指导居民合理营养、平衡膳食，许多国家制订膳食营养素推荐供给量，即", "options": {"A": "DRIs", "B": "RDA", "C": "RNI", "D": "EAR", "E": "AI"}, "answer": "A", "page": 38, "analysis": null, "analysisSource": null}, {"id": "ch00-2", "chapter": "绪论", "number": "2", "stem": "下列不属于宏量营养素的是", "options": {"A": "脂肪", "B": "蛋白质", "C": "矿物质", "D": "碳水化合物"}, "answer": "C", "page": 38, "analysis": null, "analysisSource": null}, {"id": "ch00-3", "chapter": "绪论", "number": "3", "stem": "下列属于微量营养素的是", "options": {"A": "膳食纤维", "B": "水", "C": "维生素", "D": "氨基酸", "E": "磷脂"}, "answer": "C", "page": 38, "analysis": null, "analysisSource": null}, {"id": "ch00-4", "chapter": "绪论", "number": "4", "stem": "以EAR作为基础制订的参考摄入量水平称为", "options": {"A": "DRI", "B": "RNI", "C": "UL", "D": "RAD", "E": "AI"}, "answer": "B", "page": 38, "analysis": null, "analysisSource": null}, {"id": "ch01-1", "chapter": "第1章 宏量营养素和能量", "number": "1", "stem": "可作为参考蛋白的食物蛋白质是", "options": {"A": "鱼肉蛋白", "B": "鸡蛋蛋白", "C": "大豆蛋白", "D": "牛肉蛋白", "E": "酪蛋白"}, "answer": "B", "page": 41, "analysis": null, "analysisSource": null}, {"id": "ch01-2", "chapter": "第1章 宏量营养素和能量", "number": "2", "stem": "下列仅属于婴儿期必需氨基酸的是", "options": {"A": "赖氨酸", "B": "色氨酸", "C": "胱氨酸", "D": "组氨酸", "E": "苏氨酸"}, "answer": "D", "page": 41, "analysis": null, "analysisSource": null}, {"id": "ch01-3", "chapter": "第1章 宏量营养素和能量", "number": "3", "stem": "下列在结构上属于单糖的是", "options": {"A": "果糖", "B": "乳糖", "C": "蔗糖", "D": "海藻糖", "E": "麦芽糖"}, "answer": "A", "page": 41, "analysis": null, "analysisSource": null}, {"id": "ch01-4", "chapter": "第1章 宏量营养素和能量", "number": "4", "stem": "我国居民膳食碳水化合物的推荐摄入量为总能量的", "options": {"A": "20%～30%", "B": "40%～50%", "C": "50%～65%", "D": "70%～75%", "E": "80%～90%"}, "answer": "C", "page": 41, "analysis": "碳水化合物　脂类　蛋白质　50%～65%　20%～30%　10%～15%　4 kcal/g　9 kcal/g　4 kcal/g", "analysisSource": "第43页·（二）填空题答案"}, {"id": "ch01-5", "chapter": "第1章 宏量营养素和能量", "number": "5", "stem": "含10碳的脂肪酸为", "options": {"A": "长链脂肪酸", "B": "中链脂肪酸", "C": "短链脂肪酸", "D": "超长链脂肪酸", "E": "超短链脂肪酸"}, "answer": "B", "page": 41, "analysis": null, "analysisSource": null}, {"id": "ch01-6", "chapter": "第1章 宏量营养素和能量", "number": "6", "stem": "下列关于胆固醇的说法错误的是", "options": {"A": "体内胆固醇可来源于膳食，人体自身不能合成", "B": "胆固醇是合成胆汁酸的原料", "C": "7-脱氢胆固醇在皮肤中经紫外线照射可转变成维生素D₃", "D": "胆固醇是细胞膜的重要成分", "E": "胆固醇是人体内的许多重要活性物质的合成材料"}, "answer": "A", "page": 41, "analysis": null, "analysisSource": null}, {"id": "ch01-7", "chapter": "第1章 宏量营养素和能量", "number": "7", "stem": "________的食物热效应最高", "options": {"A": "碳水化合物", "B": "脂肪", "C": "蛋白质", "D": "上述的混合", "E": "脂肪和碳水化合物"}, "answer": "C", "page": 41, "analysis": null, "analysisSource": null}, {"id": "ch01-8", "chapter": "第1章 宏量营养素和能量", "number": "8", "stem": "1 cal=________J", "options": {"A": "0.239", "B": "4.184", "C": "16.81", "D": "29.34", "E": "37.56"}, "answer": "B", "page": 41, "analysis": null, "analysisSource": null}, {"id": "ch01-9", "chapter": "第1章 宏量营养素和能量", "number": "9", "stem": "谷类蛋白质的第一限制氨基酸为", "options": {"A": "苯丙氨酸", "B": "蛋氨酸", "C": "赖氨酸", "D": "苏氨酸", "E": "亮氨酸"}, "answer": "C", "page": 41, "analysis": "如大豆蛋白可以弥补米面蛋白中赖氨酸的不足。", "analysisSource": "第44页·（四）简答题答案"}, {"id": "ch01-10", "chapter": "第1章 宏量营养素和能量", "number": "10", "stem": "我国人民膳食中蛋白质的主要来源是", "options": {"A": "肉类", "B": "蛋类", "C": "奶类", "D": "谷类", "E": "鱼类"}, "answer": "D", "page": 41, "analysis": null, "analysisSource": null}, {"id": "ch01-11", "chapter": "第1章 宏量营养素和能量", "number": "11", "stem": "流行病学调查发现高纤维素膳食人群中", "options": {"A": "结肠癌及结肠炎发生率较低", "B": "食管癌发生率较低", "C": "乳腺癌发生率较低", "D": "膀胱癌发生率较低", "E": "肝癌发生率较低"}, "answer": "A", "page": 41, "analysis": "增强肠内渗透压，预防肠癌的发生。", "analysisSource": "第44页·（四）简答题答案"}, {"id": "ch01-12", "chapter": "第1章 宏量营养素和能量", "number": "12", "stem": "在动物类食物中，含必需脂肪酸最多的是", "options": {"A": "猪油", "B": "瘦肉", "C": "肥肉", "D": "鱼油", "E": "内脏"}, "answer": "D", "page": 41, "analysis": "植物油　鱼油", "analysisSource": "第43页·（二）填空题答案"}, {"id": "ch01-13", "chapter": "第1章 宏量营养素和能量", "number": "13", "stem": "BV可评价蛋白质的", "options": {"A": "含量", "B": "利用率", "C": "吸收率", "D": "消化率", "E": "功效比值"}, "answer": "B", "page": 41, "analysis": null, "analysisSource": null}, {"id": "ch01-14", "chapter": "第1章 宏量营养素和能量", "number": "14", "stem": "直接提供中枢神经系统活动所需能量的是", "options": {"A": "脂肪酸", "B": "氨基酸", "C": "葡萄糖", "D": "麦芽糖", "E": "果糖"}, "answer": "C", "page": 42, "analysis": null, "analysisSource": null}, {"id": "ch01-15", "chapter": "第1章 宏量营养素和能量", "number": "15", "stem": "儿童、青少年膳食中蛋白质提供的能量应占膳食总能量的", "options": {"A": "10%～12%", "B": "12%～14%", "C": "20%～30%", "D": "55%～65%", "E": "20%～25%"}, "answer": "B", "page": 42, "analysis": null, "analysisSource": null}, {"id": "ch01-16", "chapter": "第1章 宏量营养素和能量", "number": "16", "stem": "限制氨基酸的存在，使机体", "options": {"A": "蛋白质的吸收受到限制", "B": "蛋白质提供热能受到限制", "C": "蛋白质的消化受到限制", "D": "蛋白质分解代谢受到限制", "E": "合成组织蛋白质受到限制"}, "answer": "E", "page": 42, "analysis": null, "analysisSource": null}, {"id": "ch01-17", "chapter": "第1章 宏量营养素和能量", "number": "17", "stem": "以下均为必需氨基酸是", "options": {"A": "赖氨酸和半胱氨酸", "B": "赖氨酸和谷氨酸", "C": "赖氨酸和色氨酸", "D": "半胱氨酸和谷氨酸", "E": "谷氨酸和色氨酸"}, "answer": "C", "page": 42, "analysis": null, "analysisSource": null}, {"id": "ch01-18", "chapter": "第1章 宏量营养素和能量", "number": "18", "stem": "为保证合理营养、维持健康，我们应主要靠吃________为身体提供能量", "options": {"A": "谷类", "B": "动物性食物", "C": "豆类及其制品", "D": "蔬菜、水果类", "E": "纯热能食物"}, "answer": "A", "page": 42, "analysis": null, "analysisSource": null}, {"id": "ch01-19", "chapter": "第1章 宏量营养素和能量", "number": "19", "stem": "处于负氮平衡的人群是", "options": {"A": "婴幼儿", "B": "孕妇", "C": "成年男性", "D": "癌症病人", "E": "手术恢复期的病人"}, "answer": "D", "page": 42, "analysis": "癌症患者常伴有骨骼肌蛋白丢失和营养不良，整体蛋白质更新率增加。长期的负氮平衡，导致蛋白质-热能营养不良、免疫力低下及对手术等抗肿瘤治疗的耐受力下降。", "analysisSource": "第113页·（四）简答题答案"}, {"id": "ch01-20", "chapter": "第1章 宏量营养素和能量", "number": "20", "stem": "反式脂肪酸对人体的影响主要有", "options": {"A": "使血糖水平升高", "B": "使血中的LDL水平升高", "C": "使血中的HDL水平降低", "D": "使血中胰岛素水平升高", "E": "可增加心血管疾病的危险"}, "answer": "E", "page": 42, "analysis": "反式脂肪酸明显增加冠心病的风险。", "analysisSource": "第93页·（三）简答题答案"}, {"id": "ch02-1", "chapter": "第2章 微量营养素与水", "number": "1", "stem": "具有激素性质的维生素是", "options": {"A": "维生素B₁", "B": "维生素B₂", "C": "维生素D", "D": "维生素A", "E": "维生素E"}, "answer": "C", "page": 45, "analysis": null, "analysisSource": null}, {"id": "ch02-2", "chapter": "第2章 微量营养素与水", "number": "2", "stem": "维生素B₂缺乏体征之一是", "options": {"A": "脂溢性皮炎", "B": "周围神经炎", "C": "“三D”症状", "D": "牙龈疼痛出血", "E": "癞皮病"}, "answer": "A", "page": 45, "analysis": null, "analysisSource": null}, {"id": "ch02-3", "chapter": "第2章 微量营养素与水", "number": "3", "stem": "含维生素C最多的蔬菜是", "options": {"A": "大白菜", "B": "油菜", "C": "青椒", "D": "大萝卜", "E": "花椰菜"}, "answer": "C", "page": 46, "analysis": null, "analysisSource": null}, {"id": "ch02-4", "chapter": "第2章 微量营养素与水", "number": "4", "stem": "野果的营养特点是", "options": {"A": "富含维生素C和胡萝卜素", "B": "富含维生素B₁", "C": "富含维生素A和D", "D": "富含维生素E", "E": "富含维生素B₂"}, "answer": "A", "page": 46, "analysis": null, "analysisSource": null}, {"id": "ch02-5", "chapter": "第2章 微量营养素与水", "number": "5", "stem": "增加________能作为亚硝酸化合物的阻断剂", "options": {"A": "维生素A", "B": "维生素B", "C": "维生素C", "D": "维生素D", "E": "维生素E"}, "answer": "C", "page": 46, "analysis": "可阻断亚硝酸盐在体内形成，具有辅助抑制肿瘤的作用。", "analysisSource": "第49页·（四）简答题答案"}, {"id": "ch02-6", "chapter": "第2章 微量营养素与水", "number": "6", "stem": "下列哪种维生素具有抗氧化功能", "options": {"A": "维生素K", "B": "维生素B₂", "C": "维生素C", "D": "维生素D", "E": "烟酸"}, "answer": "C", "page": 46, "analysis": "抗氧化作用。", "analysisSource": "第49页·（四）简答题答案"}, {"id": "ch02-7", "chapter": "第2章 微量营养素与水", "number": "7", "stem": "缺乏维生素________可导致夜盲症", "options": {"A": "A", "B": "C", "C": "D", "D": "E", "E": "K"}, "answer": "A", "page": 46, "analysis": "维持正常视觉。", "analysisSource": "第48页·（四）简答题答案"}, {"id": "ch02-8", "chapter": "第2章 微量营养素与水", "number": "8", "stem": "多晒太阳可预防", "options": {"A": "夜盲症", "B": "佝偻病", "C": "坏血病", "D": "脚气病", "E": "巨幼红细胞性贫血"}, "answer": "B", "page": 46, "analysis": "人体皮肤下存在的7-脱氢胆固醇，在紫外线或日光的照射下，可转化成维生素D₃……以此预防维生素D缺乏症的发生。", "analysisSource": "第49页·（四）简答题答案"}, {"id": "ch02-9", "chapter": "第2章 微量营养素与水", "number": "9", "stem": "脚气病由于缺乏下列哪种维生素所致", "options": {"A": "烟酸", "B": "硫胺素", "C": "叶酸", "D": "核黄素", "E": "维生素D"}, "answer": "B", "page": 46, "analysis": null, "analysisSource": null}, {"id": "ch02-10", "chapter": "第2章 微量营养素与水", "number": "10", "stem": "维生素B₁在体内的活性形式是", "options": {"A": "TPP", "B": "硫胺酸", "C": "ATP", "D": "硫胺酸焦硫酸钠", "E": "以上都不是"}, "answer": "A", "page": 46, "analysis": null, "analysisSource": null}, {"id": "ch02-11", "chapter": "第2章 微量营养素与水", "number": "11", "stem": "维生素B₆在体内的主要活性形式", "options": {"A": "吡哆醇", "B": "吡哆醛", "C": "吡哆胺", "D": "硫酸吡哆醛", "E": "磷酸吡哆醛"}, "answer": "E", "page": 46, "analysis": null, "analysisSource": null}, {"id": "ch02-12", "chapter": "第2章 微量营养素与水", "number": "12", "stem": "维生素B₂缺乏的表现是", "options": {"A": "坏血病", "B": "口角炎", "C": "佝偻病", "D": "克汀病", "E": "克山病"}, "answer": "B", "page": 46, "analysis": null, "analysisSource": null}, {"id": "ch02-13", "chapter": "第2章 微量营养素与水", "number": "13", "stem": "主要来源于植物油的维生素为", "options": {"A": "维生素C", "B": "维生素D", "C": "维生素E", "D": "维生素A", "E": "维生素PP"}, "answer": "C", "page": 46, "analysis": null, "analysisSource": null}, {"id": "ch02-14", "chapter": "第2章 微量营养素与水", "number": "14", "stem": "我国成人叶酸的适宜参考摄入量（RNI）为", "options": {"A": "100 μg", "B": "200 μg", "C": "300 μg", "D": "400 μg", "E": "500 μg"}, "answer": "D", "page": 46, "analysis": null, "analysisSource": null}, {"id": "ch02-15", "chapter": "第2章 微量营养素与水", "number": "15", "stem": "调节人体钙磷代谢的维生素是", "options": {"A": "维生素A", "B": "维生素B₁", "C": "维生素C", "D": "维生素D", "E": "维生素E"}, "answer": "D", "page": 46, "analysis": "具有增加钙吸收、骨钙动员及磷吸收等生物学作用。", "analysisSource": "第49页·（四）简答题答案"}, {"id": "ch02-16", "chapter": "第2章 微量营养素与水", "number": "16", "stem": "类胡萝卜素在体内可以转变成哪种维生素", "options": {"A": "维生素A", "B": "维生素D", "C": "维生素C", "D": "核黄素", "E": "硫胺素"}, "answer": "A", "page": 46, "analysis": "其中胡萝卜素的摄入量应折合成维生素A的摄入量。", "analysisSource": "第5页·实习一膳食调查与评价"}, {"id": "ch02-17", "chapter": "第2章 微量营养素与水", "number": "17", "stem": "参与凝血过程的维生素为", "options": {"A": "维生素A", "B": "维生素D", "C": "维生素B₁", "D": "维生素K", "E": "维生素C"}, "answer": "D", "page": 46, "analysis": "有凝血机制障碍者加用维生素K 15 mg", "analysisSource": "第86页·（五）案例分析答案"}, {"id": "ch02-18", "chapter": "第2章 微量营养素与水", "number": "18", "stem": "维生素A主要的食物来源为", "options": {"A": "肝脏", "B": "肉类", "C": "坚果", "D": "蘑菇", "E": "禽类"}, "answer": "A", "page": 46, "analysis": null, "analysisSource": null}, {"id": "ch02-19", "chapter": "第2章 微量营养素与水", "number": "19", "stem": "以下哪一组均为人体必需微量元素", "options": {"A": "铁、锰、镉、氟、铜", "B": "铁、碘、铜、锌、铬", "C": "铅、钡、锡、钒、铜", "D": "铁、碘、硒、铬、钡", "E": "钴、硒、铬、磷、锡"}, "answer": "B", "page": 47, "analysis": null, "analysisSource": null}, {"id": "ch02-20", "chapter": "第2章 微量营养素与水", "number": "20", "stem": "人体内含量最多的矿物质是", "options": {"A": "镁", "B": "铁", "C": "磷", "D": "钙", "E": "钠"}, "answer": "D", "page": 47, "analysis": null, "analysisSource": null}, {"id": "ch02-21", "chapter": "第2章 微量营养素与水", "number": "21", "stem": "以下哪种措施可以有效促进钙吸收", "options": {"A": "多吃绿叶蔬菜", "B": "多喝咖啡", "C": "多摄食脂肪", "D": "多吃谷类食物", "E": "经常接受充足的户外日光照射"}, "answer": "E", "page": 47, "analysis": "人体皮肤下存在的7-脱氢胆固醇，在紫外线或日光的照射下，可转化成维生素D₃……具有增加钙吸收、骨钙动员及磷吸收等生物学作用。", "analysisSource": "第49页·（四）简答题答案"}, {"id": "ch02-22", "chapter": "第2章 微量营养素与水", "number": "22", "stem": "钙最丰富和良好的食物来源是", "options": {"A": "蔬菜、水果", "B": "乳类及乳制品", "C": "粮谷类", "D": "肉类", "E": "植物油"}, "answer": "B", "page": 47, "analysis": "补钙食物首选奶及奶制品", "analysisSource": "第109页·（五）案例分析答案"}, {"id": "ch02-23", "chapter": "第2章 微量营养素与水", "number": "23", "stem": "中国营养学会推荐成人钙的推荐摄入量（mg/d）是", "options": {"A": "800", "B": "500", "C": "1 000", "D": "1 200", "E": "2 000"}, "answer": "A", "page": 47, "analysis": "充足的钙摄入：成年人钙摄入量800 mg/d", "analysisSource": "第109页·（四）简答题答案"}, {"id": "ch02-24", "chapter": "第2章 微量营养素与水", "number": "24", "stem": "以下哪种食物含铁量比较丰富，且铁的吸收和利用率比较高", "options": {"A": "红枣", "B": "菠菜", "C": "牛奶", "D": "动物血", "E": "苹果"}, "answer": "D", "page": 47, "analysis": "含铁丰富、易吸收的食物如鸡肝、鸭肝、猪肝及动物血类物品", "analysisSource": "第86页·（五）案例分析答案"}, {"id": "ch02-25", "chapter": "第2章 微量营养素与水", "number": "25", "stem": "根据《中国居民膳食营养素参考摄入量（2013版）》，成年男女每日铁的RNI分别是", "options": {"A": "10 mg和15 mg", "B": "30 mg和35 mg", "C": "20 mg和25 mg", "D": "25 mg和30 mg", "E": "12 mg和20 mg"}, "answer": "E", "page": 47, "analysis": null, "analysisSource": null}, {"id": "ch02-26", "chapter": "第2章 微量营养素与水", "number": "26", "stem": "某儿童生长发育迟缓，食欲减退，有异食癖，可能缺乏以下哪种元素", "options": {"A": "钙", "B": "碘", "C": "锌", "D": "镁", "E": "维生素D"}, "answer": "C", "page": 47, "analysis": "儿童更容易出现锌缺乏，主要表现为生长发育迟缓、食欲减退及异食癖、第二性征发育障碍、皮肤伤口愈合不良以及免疫力下降等症状。", "analysisSource": "第50页·（四）简答题答案"}, {"id": "ch02-27", "chapter": "第2章 微量营养素与水", "number": "27", "stem": "硒的良好食物来源是", "options": {"A": "蔬菜", "B": "水果", "C": "粮食", "D": "海产品", "E": "奶制品"}, "answer": "D", "page": 47, "analysis": null, "analysisSource": null}, {"id": "ch02-28", "chapter": "第2章 微量营养素与水", "number": "28", "stem": "目前认为，下列哪种疾病与硒缺乏有关", "options": {"A": "佝偻病", "B": "甲状腺肿", "C": "克山病", "D": "脚气病", "E": "癞皮病"}, "answer": "C", "page": 47, "analysis": null, "analysisSource": null}, {"id": "ch03-1", "chapter": "第3章 食物中的生物活性成分、肠道菌群", "number": "1", "stem": "中国营养学会依据循证营养学的原理和方法，在《中国居民膳食营养素参考摄入量（2013版）》中建议了部分植物化学物的________值", "options": {"A": "RNI或AI", "B": "EAR和RNI", "C": "RNI和UL", "D": "AMDR和UL", "E": "SPL和UL"}, "answer": "E", "page": 51, "analysis": null, "analysisSource": null}, {"id": "ch03-2", "chapter": "第3章 食物中的生物活性成分、肠道菌群", "number": "2", "stem": "番茄红素的特定建议值是", "options": {"A": "6 mg/d", "B": "12 mg/d", "C": "18 mg/d", "D": "24 mg/d", "E": "32 mg/d"}, "answer": "C", "page": 52, "analysis": null, "analysisSource": null}, {"id": "ch03-3", "chapter": "第3章 食物中的生物活性成分、肠道菌群", "number": "3", "stem": "《中国居民膳食营养素参考摄入量（2013版）》确定下列哪种酚和多酚化合物的可耐受最高摄入量为120 mg/d", "options": {"A": "儿茶素", "B": "大豆异黄酮", "C": "白藜芦醇", "D": "原花青素", "E": "花色苷"}, "answer": "B", "page": 52, "analysis": null, "analysisSource": null}, {"id": "ch03-4", "chapter": "第3章 食物中的生物活性成分、肠道菌群", "number": "4", "stem": "下列属于三萜类化合物的是", "options": {"A": "龙脑", "B": "青蒿素", "C": "雷公藤内酯", "D": "植物甾醇", "E": "叶黄素"}, "answer": "D", "page": 52, "analysis": null, "analysisSource": null}, {"id": "ch03-5", "chapter": "第3章 食物中的生物活性成分、肠道菌群", "number": "5", "stem": "下列植物甾醇的生物学功能中，发现的最早、研究也最为深入的是", "options": {"A": "抗癌作用", "B": "抗炎作用", "C": "降胆固醇作用", "D": "抗氧化作用", "E": "抗病毒作用"}, "answer": "C", "page": 52, "analysis": null, "analysisSource": null}, {"id": "ch03-6", "chapter": "第3章 食物中的生物活性成分、肠道菌群", "number": "6", "stem": "《中国居民膳食营养素参考摄入量（2013版）》建议我国成人植物甾醇、植物甾醇酯的UL值分别为", "options": {"A": "0.9 g/d、1.5 g/d", "B": "2.4 g/d、3.9 g/d", "C": "0.9 g/d、2.4 g/d", "D": "0.9 g/d、3.9 g/d", "E": "1.5 g/d、3.9 g/d"}, "answer": "B", "page": 52, "analysis": null, "analysisSource": null}, {"id": "ch03-7", "chapter": "第3章 食物中的生物活性成分、肠道菌群", "number": "7", "stem": "下列类胡萝卜素不具有维生素A原活性的是", "options": {"A": "α-胡萝卜素和叶黄素", "B": "β-胡萝卜素和番茄红素", "C": "γ-胡萝卜素和玉米黄素", "D": "α-胡萝卜素和γ-胡萝卜素", "E": "番茄红素和叶黄素"}, "answer": "E", "page": 52, "analysis": null, "analysisSource": null}, {"id": "ch03-8", "chapter": "第3章 食物中的生物活性成分、肠道菌群", "number": "8", "stem": "下列食物中植物甾醇含量最高的是", "options": {"A": "全麦粉", "B": "大米", "C": "玉米胚芽油", "D": "桔子", "E": "芹菜"}, "answer": "C", "page": 52, "analysis": null, "analysisSource": null}, {"id": "ch03-9", "chapter": "第3章 食物中的生物活性成分、肠道菌群", "number": "9", "stem": "下列关于硫辛酸说法错误的是", "options": {"A": "硫辛酸是某些植物和细菌生长所必需的物质", "B": "硫辛酸广泛存在于各种动植物性食物中", "C": "硫辛酸在蔬菜、水果中的含量最为丰富", "D": "我国居民每天通过膳食摄入硫辛酸的量可能不足2 mg", "E": "硫辛酸有氧化型和还原型两种形式，可以在体内相互转换"}, "answer": "C", "page": 52, "analysis": null, "analysisSource": null}, {"id": "ch03-10", "chapter": "第3章 食物中的生物活性成分、肠道菌群", "number": "10", "stem": "姜黄素属于下列哪种植物化学物", "options": {"A": "酚和多酚化合物", "B": "有机硫化物", "C": "皂苷类化合物", "D": "植物甾醇", "E": "类胡萝卜素"}, "answer": "A", "page": 52, "analysis": null, "analysisSource": null}, {"id": "ch04-1", "chapter": "第4章 各类食物的营养价值", "number": "1", "stem": "________食物是碳水化合物、蛋白质、B族维生素和部分矿物质的良好来源", "options": {"A": "果蔬", "B": "禽畜肉", "C": "谷薯杂豆类", "D": "大豆坚果", "E": "乳类"}, "answer": "C", "page": 55, "analysis": null, "analysisSource": null}, {"id": "ch04-2", "chapter": "第4章 各类食物的营养价值", "number": "2", "stem": "谷类的维生素主要存在于", "options": {"A": "糊粉层和胚芽", "B": "谷皮和糊粉层", "C": "胚乳", "D": "胚乳和胚", "E": "谷皮"}, "answer": "A", "page": 56, "analysis": null, "analysisSource": null}, {"id": "ch04-3", "chapter": "第4章 各类食物的营养价值", "number": "3", "stem": "________是谷粒的主要部分", "options": {"A": "谷皮", "B": "胚乳", "C": "糊粉层", "D": "胚", "E": "谷皮与糊粉层"}, "answer": "B", "page": 56, "analysis": null, "analysisSource": null}, {"id": "ch04-4", "chapter": "第4章 各类食物的营养价值", "number": "4", "stem": "全谷类食物是膳食纤维的重要来源，主要在________部位", "options": {"A": "谷皮", "B": "胚乳", "C": "糊粉层", "D": "胚", "E": "胚乳和胚"}, "answer": "A", "page": 56, "analysis": null, "analysisSource": null}, {"id": "ch04-5", "chapter": "第4章 各类食物的营养价值", "number": "5", "stem": "________是维生素、矿物质、膳食纤维和植物化学物的重要来源", "options": {"A": "果蔬", "B": "禽畜肉", "C": "谷薯杂豆类", "D": "大豆坚果", "E": "乳类"}, "answer": "A", "page": 56, "analysis": null, "analysisSource": null}, {"id": "ch04-6", "chapter": "第4章 各类食物的营养价值", "number": "6", "stem": "乳类蛋白质主要是", "options": {"A": "酪蛋白", "B": "乳球蛋白", "C": "乳清蛋白", "D": "醇溶蛋白", "E": "球蛋白"}, "answer": "A", "page": 56, "analysis": null, "analysisSource": null}, {"id": "ch04-7", "chapter": "第4章 各类食物的营养价值", "number": "7", "stem": "杂豆不包括", "options": {"A": "红豆", "B": "绿豆", "C": "大豆", "D": "芸豆", "E": "花豆"}, "answer": "C", "page": 56, "analysis": null, "analysisSource": null}, {"id": "ch04-8", "chapter": "第4章 各类食物的营养价值", "number": "8", "stem": "________脂肪含量相对较低，且含有较多的不饱和脂肪酸，对预防血脂异常和心血管疾病等有一定作用，可首选", "options": {"A": "水产品类", "B": "禽类", "C": "畜肉类", "D": "红肉类", "E": "蛋类"}, "answer": "A", "page": 56, "analysis": null, "analysisSource": null}, {"id": "ch04-9", "chapter": "第4章 各类食物的营养价值", "number": "9", "stem": "乳中碳水化合物含量形式为", "options": {"A": "淀粉", "B": "葡萄糖", "C": "蔗糖", "D": "乳糖", "E": "果糖"}, "answer": "D", "page": 56, "analysis": null, "analysisSource": null}, {"id": "ch05-1", "chapter": "第5章 不同生理阶段的营养", "number": "1", "stem": "妊娠期妇女血容量发生变化，容易出现", "options": {"A": "生理性贫血", "B": "缺铁性贫血", "C": "巨幼红细胞性贫血", "D": "混合型贫血", "E": "病理性贫血"}, "answer": "A", "page": 59, "analysis": null, "analysisSource": null}, {"id": "ch05-2", "chapter": "第5章 不同生理阶段的营养", "number": "2", "stem": "某孕妇，孕前BMI为27，其孕期适宜增加的体重应为________kg", "options": {"A": "6.0～6.8", "B": "7.0～11.5", "C": "9.5～10.5", "D": "11.5～16.0", "E": "12.5～18.0"}, "answer": "B", "page": 59, "analysis": null, "analysisSource": null}, {"id": "ch05-3", "chapter": "第5章 不同生理阶段的营养", "number": "3", "stem": "胎儿神经管畸形的发生与妊娠早期缺乏________有关", "options": {"A": "烟酸", "B": "钙", "C": "铁", "D": "叶酸", "E": "碘"}, "answer": "D", "page": 59, "analysis": "叶酸　维生素A", "analysisSource": "第61页·（二）填空题答案"}, {"id": "ch05-4", "chapter": "第5章 不同生理阶段的营养", "number": "4", "stem": "初乳中富含", "options": {"A": "免疫球蛋白和乳铁蛋白", "B": "乳糖和免疫球蛋白", "C": "脂肪和乳铁蛋白", "D": "乳糖和脂肪", "E": "蛋白质和脂肪"}, "answer": "A", "page": 59, "analysis": null, "analysisSource": null}, {"id": "ch05-5", "chapter": "第5章 不同生理阶段的营养", "number": "5", "stem": "与人乳相比，牛乳中________含量较低", "options": {"A": "蛋白质", "B": "钙", "C": "钠", "D": "钾", "E": "亚油酸"}, "answer": "E", "page": 60, "analysis": null, "analysisSource": null}, {"id": "ch05-6", "chapter": "第5章 不同生理阶段的营养", "number": "6", "stem": "完全人工喂养的婴儿最好选择", "options": {"A": "牛奶", "B": "代乳品", "C": "婴儿配方奶粉", "D": "脱脂奶粉", "E": "全脂奶粉"}, "answer": "C", "page": 60, "analysis": "婴儿配方奶粉：以牛乳为基础，依据母乳的营养素含量及其组成模式进行调整配制而成。", "analysisSource": "第61页·（一）名词解释"}, {"id": "ch05-7", "chapter": "第5章 不同生理阶段的营养", "number": "7", "stem": "学龄前儿童膳食蛋白质中来源动物性的蛋白质应占到", "options": {"A": "1/2", "B": "1/3", "C": "2/3", "D": "1/4", "E": "3/5"}, "answer": "A", "page": 60, "analysis": null, "analysisSource": null}, {"id": "ch05-8", "chapter": "第5章 不同生理阶段的营养", "number": "8", "stem": "导致老年人皮肤合成维生素D功能下降的主要原因是", "options": {"A": "食欲下降", "B": "户外活动减少", "C": "缺钙", "D": "消化系统功能减退", "E": "代谢功能降低"}, "answer": "B", "page": 60, "analysis": null, "analysisSource": null}, {"id": "ch05-9", "chapter": "第5章 不同生理阶段的营养", "number": "9", "stem": "孕末期蛋白质应每日增加________g", "options": {"A": "10", "B": "15", "C": "20", "D": "25", "E": "30"}, "answer": "E", "page": 60, "analysis": null, "analysisSource": null}, {"id": "ch05-10", "chapter": "第5章 不同生理阶段的营养", "number": "10", "stem": "孕妇碘的需要量增加，膳食中应多采用", "options": {"A": "牛奶", "B": "豆类", "C": "海产品", "D": "肝脏", "E": "蛋类"}, "answer": "C", "page": 60, "analysis": null, "analysisSource": null}, {"id": "ch05-11", "chapter": "第5章 不同生理阶段的营养", "number": "11", "stem": "关于分娩后一个月内的膳食，下列哪种说法不正确", "options": {"A": "提供营养丰富、易消化的食品", "B": "保证充足的蛋白质、钙和维生素", "C": "可多吃些菜汤", "D": "多喝鸡汤、猪蹄肉汤", "E": "禁止吃水果、青菜"}, "answer": "E", "page": 60, "analysis": null, "analysisSource": null}, {"id": "ch05-12", "chapter": "第5章 不同生理阶段的营养", "number": "12", "stem": "下列哪项不是孕妇营养不良会出现的情况", "options": {"A": "营养性贫血", "B": "蛋白质水肿", "C": "坏血病", "D": "佝偻病", "E": "暗适应下降"}, "answer": "D", "page": 60, "analysis": null, "analysisSource": null}, {"id": "ch05-13", "chapter": "第5章 不同生理阶段的营养", "number": "13", "stem": "婴儿最适应的食品是", "options": {"A": "牛奶", "B": "母乳", "C": "米粉", "D": "炼乳", "E": "米汤"}, "answer": "B", "page": 60, "analysis": "营养齐全，能满足4～6月龄婴儿生长发育需要；含丰富抗感染物质，可提高婴儿抵抗力。", "analysisSource": "第62页·（四）简答题答案"}, {"id": "ch05-14", "chapter": "第5章 不同生理阶段的营养", "number": "14", "stem": "开始给婴儿添加辅食的适宜时间应为________月龄", "options": {"A": "2～3", "B": "4～6", "C": "6～8", "D": "10", "E": "12"}, "answer": "B", "page": 60, "analysis": null, "analysisSource": null}, {"id": "ch05-15", "chapter": "第5章 不同生理阶段的营养", "number": "15", "stem": "孕妇的热能摄入量是否适宜可通过定期测量体重的方法来判定，一般孕前体重正常的妇女自孕中期开始，每周的体重增加值应为", "options": {"A": "0.5～0.6 kg", "B": "0.35～0.4 kg", "C": "0.3～0.4 kg", "D": "0.2 kg", "E": "0.1 kg"}, "answer": "B", "page": 60, "analysis": null, "analysisSource": null}, {"id": "ch05-16", "chapter": "第5章 不同生理阶段的营养", "number": "16", "stem": "孕妇出现生理性贫血主要是因为", "options": {"A": "血容量增加", "B": "红细胞绝对数量减少", "C": "血容量减少，红细胞减少", "D": "白细胞绝对数量增加", "E": "血容量增加，但红细胞数量增加相对较少"}, "answer": "E", "page": 60, "analysis": "孕妇由于生理的变化，血容量增加大于红细胞数量增加，所以需要更多的铁来合成血红蛋白。", "analysisSource": "第116页·（五）案例分析答案"}, {"id": "ch05-17", "chapter": "第5章 不同生理阶段的营养", "number": "17", "stem": "乳母摄入的营养素中不能通过乳腺进入乳汁的是", "options": {"A": "维生素A、铁", "B": "维生素D、铁", "C": "维生素A、锌", "D": "维生素D、锌", "E": "维生素D、钙"}, "answer": "B", "page": 60, "analysis": null, "analysisSource": null}, {"id": "ch05-18", "chapter": "第5章 不同生理阶段的营养", "number": "18", "stem": "婴幼儿佝偻病主要是由于缺乏________引起的", "options": {"A": "维生素A", "B": "维生素C", "C": "维生素D", "D": "硫胺素", "E": "核黄素"}, "answer": "C", "page": 60, "analysis": null, "analysisSource": null}, {"id": "ch05-19", "chapter": "第5章 不同生理阶段的营养", "number": "19", "stem": "幼儿在1周岁到满3周岁前，营养物质的获得需从以母乳为主过渡到以________等食物为主", "options": {"A": "蛋黄", "B": "谷类", "C": "肉类", "D": "代乳品", "E": "牛奶"}, "answer": "B", "page": 61, "analysis": null, "analysisSource": null}, {"id": "ch05-20", "chapter": "第5章 不同生理阶段的营养", "number": "20", "stem": "老年人饮食中应", "options": {"A": "少用蔬菜", "B": "不用豆类", "C": "粗细搭配", "D": "适当加碱", "E": "增加肉类"}, "answer": "C", "page": 61, "analysis": "食物粗细搭配，易于消化，选择适合的烹调方式，注意食物的色香味形和硬度，减少或避免油炸、腌制及辛辣刺激的食物。", "analysisSource": "第62页·（四）简答题答案"}, {"id": "ch06-1", "chapter": "第6章 营养教育在护理中的应用", "number": "1", "stem": "饮食结构类型的划分主要依据是", "options": {"A": "经济发展水平", "B": "食物资源情况", "C": "动物性食物和植物性食物比例", "D": "蛋白质的摄入量", "E": "地理区域"}, "answer": "C", "page": 63, "analysis": "根据膳食中动物性、植物性食物所占的比重，以及能量、蛋白质、脂肪和碳水化合物的供给量作为划分膳食结构的标准", "analysisSource": "第64页·（三）填空题题干"}, {"id": "ch06-2", "chapter": "第6章 营养教育在护理中的应用", "number": "2", "stem": "我国的第一个膳食指南是在________年制定的", "options": {"A": "1987", "B": "1959", "C": "1992", "D": "1989", "E": "2002"}, "answer": "D", "page": 63, "analysis": "我国先后于1989年、1997年、2007年、2016年分别制定了《中国居民膳食指南》", "analysisSource": "第35页·实习七营养教育"}, {"id": "ch06-3", "chapter": "第6章 营养教育在护理中的应用", "number": "3", "stem": "目前我国使用的《中国居民膳食指南》是在________年由中国营养学会常务理事会通过并发布的", "options": {"A": "1989", "B": "2002", "C": "1997", "D": "2007", "E": "2016"}, "answer": "E", "page": 63, "analysis": "我国先后于1989年、1997年、2007年、2016年分别制定了《中国居民膳食指南》", "analysisSource": "第35页·实习七营养教育"}, {"id": "ch06-4", "chapter": "第6章 营养教育在护理中的应用", "number": "4", "stem": "中国居民平衡膳食宝塔建议奶类及其制品的每日摄入量为", "options": {"A": "100 g", "B": "150 g", "C": "200 g", "D": "300 g", "E": "250 g"}, "answer": "D", "page": 63, "analysis": "④第四层：奶类及其制品、大豆及坚果类，每天应吃奶类及其制品300 g、大豆及坚果类25～35 g；", "analysisSource": "第65页·（四）简答题答案"}, {"id": "ch06-5", "chapter": "第6章 营养教育在护理中的应用", "number": "5", "stem": "中国居民平衡膳食宝塔建议水果的每日摄入量", "options": {"A": "100～200 g", "B": "150～250 g", "C": "200～300 g", "D": "250～400 g", "E": "200～350 g"}, "answer": "E", "page": 63, "analysis": "②第二层：蔬菜类和水果类，每天应吃300～500 g和200～350 g；", "analysisSource": "第65页·（四）简答题答案"}, {"id": "ch06-6", "chapter": "第6章 营养教育在护理中的应用", "number": "6", "stem": "在饮食构成中要保证优质蛋白质占蛋白质总供给量的________以上", "options": {"A": "1/2", "B": "1/3", "C": "1/4", "D": "1/5", "E": "1/6"}, "answer": "B", "page": 63, "analysis": "优质蛋白质比例应占总蛋白的1/3。", "analysisSource": "第98页·（四）案例分析答案"}, {"id": "ch06-7", "chapter": "第6章 营养教育在护理中的应用", "number": "7", "stem": "中国居民平衡膳食宝塔（2016）建议我们每天食盐摄入量不能超过________g", "options": {"A": "10", "B": "15", "C": "6", "D": "5", "E": "3"}, "answer": "C", "page": 63, "analysis": "⑤第五层：油和盐，油脂类每天25～30 g，盐每天<6 g。", "analysisSource": "第65页·（四）简答题答案"}, {"id": "ch06-8", "chapter": "第6章 营养教育在护理中的应用", "number": "8", "stem": "平衡膳食是指", "options": {"A": "供给机体足够的热能", "B": "供给机体足够的营养素", "C": "供给机体全部所需的营养素", "D": "供给机体适宜数量的热能和各种营养素，且比例适当", "E": "供给机体足够蛋白质，且保证一定量的动物蛋白"}, "answer": "D", "page": 63, "analysis": "合理膳食：指能满足合理营养要求的膳食，从食物中摄入的能量和营养素在一个动态过程中，能提供机体一个合适的量，避免出现某些营养素的缺乏或过多而引起机体对营养需要和利用的不平衡。", "analysisSource": "第64页·（一）名词解释（合理膳食）"}, {"id": "ch06-9", "chapter": "第6章 营养教育在护理中的应用", "number": "9", "stem": "母乳喂养的婴幼儿添加辅食，从________开始最好", "options": {"A": "12个月后", "B": "满9个月", "C": "满6个月", "D": "2～3个月", "E": "1个月"}, "answer": "C", "page": 64, "analysis": null, "analysisSource": null}, {"id": "ch06-10", "chapter": "第6章 营养教育在护理中的应用", "number": "10", "stem": "中国居民膳食指南推荐平均每天摄入________种以上食物", "options": {"A": "8", "B": "10", "C": "12", "D": "14", "E": "16"}, "answer": "C", "page": 64, "analysis": null, "analysisSource": null}, {"id": "ch07-1", "chapter": "第7章 住院病人的营养调查及营养评价", "number": "1", "stem": "单独就餐或在家庭就餐的住院病人常用的膳食调查方法为", "options": {"A": "询问法", "B": "查账法", "C": "称重法", "D": "化学分析法", "E": "以上全是"}, "answer": "A", "page": 66, "analysis": null, "analysisSource": null}, {"id": "ch07-2", "chapter": "第7章 住院病人的营养调查及营养评价", "number": "2", "stem": "主要用于老年患者的营养筛查工具为", "options": {"A": "SGA", "B": "MUST", "C": "MNA", "D": "NRI", "E": "NRS 2002"}, "answer": "C", "page": 66, "analysis": null, "analysisSource": null}, {"id": "ch07-3", "chapter": "第7章 住院病人的营养调查及营养评价", "number": "3", "stem": "我国住院病人的营养风险筛查首推哪种方法", "options": {"A": "SGA", "B": "MUST", "C": "MNA", "D": "NRI", "E": "NRS 2002"}, "answer": "E", "page": 66, "analysis": null, "analysisSource": null}, {"id": "ch07-4", "chapter": "第7章 住院病人的营养调查及营养评价", "number": "4", "stem": "肱三头肌皮褶厚度（TSF）主要是用于评估", "options": {"A": "间接判断体内脂肪储备量", "B": "肌肉强度和功能衰退情况", "C": "皮肤营养状况", "D": "三头肌皮下脂肪分布", "E": "能量与蛋白代谢"}, "answer": "A", "page": 66, "analysis": "通过人体不同部位的皮褶厚度可以推算人体密度（D），进而计算体脂含量。", "analysisSource": "第13页·实习三人体测量指标及评估"}, {"id": "ch07-5", "chapter": "第7章 住院病人的营养调查及营养评价", "number": "5", "stem": "反映机体较长时间内的蛋白质营养状况的指标是", "options": {"A": "血清前白蛋白", "B": "血清白蛋白", "C": "转铁蛋白", "D": "视黄醇结合蛋白", "E": "纤维结合蛋白"}, "answer": "B", "page": 66, "analysis": null, "analysisSource": null}, {"id": "ch07-6", "chapter": "第7章 住院病人的营养调查及营养评价", "number": "6", "stem": "人体测量常用指标不包括", "options": {"A": "身高", "B": "体重", "C": "臂长", "D": "皮褶厚度", "E": "腰围"}, "answer": "C", "page": 66, "analysis": "体格测量常用指标包括身高、体重、皮褶厚度、上臂围、腰围、臀围等，处于生长发育期的儿童可加测头围、胸围及坐高。", "analysisSource": "第68页·（四）简答题答案"}, {"id": "ch07-7", "chapter": "第7章 住院病人的营养调查及营养评价", "number": "7", "stem": "我国常用的成人标准体重（kg）公式为", "options": {"A": "身高（cm）－105", "B": "身高（m）－100", "C": "身高（cm）－15", "D": "身高（m）－50", "E": "身高（cm）－108"}, "answer": "A", "page": 66, "analysis": "标准体重（kg）=身高（cm）－105", "analysisSource": "第11页·实习三人体测量指标及评估"}, {"id": "ch08-1", "chapter": "第8章 医院膳食", "number": "1", "stem": "下列基本膳食中哪项热能提供最多", "options": {"A": "治疗膳食", "B": "流质膳食", "C": "普食", "D": "半流质膳食", "E": "软食"}, "answer": "C", "page": 69, "analysis": null, "analysisSource": null}, {"id": "ch08-2", "chapter": "第8章 医院膳食", "number": "2", "stem": "下列哪项不能作为清流质的食物材料", "options": {"A": "米粉", "B": "青菜", "C": "藕粉", "D": "豆浆", "E": "肉汤"}, "answer": "D", "page": 69, "analysis": null, "analysisSource": null}, {"id": "ch08-3", "chapter": "第8章 医院膳食", "number": "3", "stem": "普通膳食的适用范围是", "options": {"A": "无发热和无消化道疾病者", "B": "消化不良，术后恢复期阶段", "C": "热，体弱，消化道疾病", "D": "病情严重，吞咽困难，口腔疾病", "E": "术后和急性消化道疾病者"}, "answer": "A", "page": 69, "analysis": "普通膳食：主要适用于体温正常或接近正常、无咀嚼困难、消化功能无障碍以及疾病恢复期的病人。", "analysisSource": "第72页·（四）简答题答案"}, {"id": "ch08-4", "chapter": "第8章 医院膳食", "number": "4", "stem": "下列哪项属于医院的基本膳食", "options": {"A": "高热量膳食", "B": "高蛋白膳食", "C": "低蛋白膳食", "D": "低盐膳食", "E": "流质膳食"}, "answer": "E", "page": 69, "analysis": "分类：普通膳食，软食，半流质膳食，流质膳食。", "analysisSource": "第72页·（四）简答题答案"}, {"id": "ch08-5", "chapter": "第8章 医院膳食", "number": "5", "stem": "以下哪种病人需高纤维素膳食", "options": {"A": "胃十二指肠溃疡恢复期的病人", "B": "患食管、胃底静脉曲张的病人", "C": "患腹泻、痢疾、慢性肠炎的病人", "D": "糖尿病的病人", "E": "胃、肠、肛门手术的病人"}, "answer": "D", "page": 69, "analysis": "增加可溶性膳食纤维素的摄入。", "analysisSource": "第108页·（四）简答题答案"}, {"id": "ch08-6", "chapter": "第8章 医院膳食", "number": "6", "stem": "李先生，35岁，体温38 ℃，口腔糜烂，自诉疼痛难忍。根据李先生的病情，应给予哪种饮食", "options": {"A": "软食", "B": "半流质膳食", "C": "流食膳食", "D": "高热量膳食", "E": "高蛋白膳食"}, "answer": "B", "page": 69, "analysis": "半流质膳食：适用于高热、患消化道疾病、身体虚弱和口腔疾病的病人，咀嚼吞咽困难的病人以及手术后的病人及刚分娩的产妇等。", "analysisSource": "第72页·（四）简答题答案"}, {"id": "ch08-7", "chapter": "第8章 医院膳食", "number": "7", "stem": "氮质血症病人应选用下列哪种膳食", "options": {"A": "低盐膳食", "B": "低蛋白膳食", "C": "低脂肪膳食", "D": "高脂肪膳食", "E": "高热量膳食"}, "answer": "B", "page": 70, "analysis": null, "analysisSource": null}, {"id": "ch08-8", "chapter": "第8章 医院膳食", "number": "8", "stem": "选用低蛋白膳食的病人，每日膳食中蛋白质供应量", "options": {"A": "1.2～2 g/kg", "B": "1.0～1.6 g/kg", "C": "0.6～0.8 g/kg", "D": "0.8～1.2g/kg", "E": "0.4～0.6 g/kg"}, "answer": "C", "page": 70, "analysis": null, "analysisSource": null}, {"id": "ch08-9", "chapter": "第8章 医院膳食", "number": "9", "stem": "大手术后的病人宜采用的膳食", "options": {"A": "高热量低蛋白膳食", "B": "高蛋白高维生素膳食", "C": "高维生素低蛋白膳食", "D": "高脂肪高蛋白膳食", "E": "低脂肪高热量膳食"}, "answer": "B", "page": 70, "analysis": null, "analysisSource": null}, {"id": "ch08-10", "chapter": "第8章 医院膳食", "number": "10", "stem": "低钠膳食除无盐外还需控制摄入食物中自然存在的含钠量，每日摄入钠量", "options": {"A": "<200 mg", "B": "<300 mg", "C": "<400 mg", "D": "<500 mg", "E": "<600 mg"}, "answer": "D", "page": 70, "analysis": null, "analysisSource": null}, {"id": "ch08-11", "chapter": "第8章 医院膳食", "number": "11", "stem": "低盐膳食每日食盐摄入量不超过", "options": {"A": "1 g", "B": "2 g", "C": "3 g", "D": "4 g", "E": "5 g"}, "answer": "C", "page": 70, "analysis": null, "analysisSource": null}, {"id": "ch08-12", "chapter": "第8章 医院膳食", "number": "12", "stem": "无盐膳食全日供钠________左右", "options": {"A": "300 mg", "B": "500 mg", "C": "700 mg", "D": "900 mg", "E": "1200 mg"}, "answer": "C", "page": 70, "analysis": null, "analysisSource": null}, {"id": "ch08-13", "chapter": "第8章 医院膳食", "number": "13", "stem": "明显消瘦、营养不良、烧伤、创伤恢复期病人，手术前后、慢性消耗性疾病病人应选用下列哪种膳食", "options": {"A": "低盐膳食", "B": "低蛋白膳食", "C": "低脂肪膳食", "D": "高糖膳食", "E": "高蛋白膳食"}, "answer": "E", "page": 70, "analysis": null, "analysisSource": null}, {"id": "ch08-14", "chapter": "第8章 医院膳食", "number": "14", "stem": "普通膳食应遵循的原则是", "options": {"A": "营养素平衡", "B": "少食多餐", "C": "易于咀嚼", "D": "易于消化，无刺激性", "E": "少用含糖高及油煎食物"}, "answer": "A", "page": 70, "analysis": null, "analysisSource": null}, {"id": "ch08-15", "chapter": "第8章 医院膳食", "number": "15", "stem": "严格限制脂肪膳食每日摄入脂肪总量应", "options": {"A": "<20 g", "B": "<40 g", "C": "<50 g", "D": "<60 g", "E": "<70 g"}, "answer": "A", "page": 70, "analysis": null, "analysisSource": null}, {"id": "ch08-16", "chapter": "第8章 医院膳食", "number": "16", "stem": "下列哪项属于治疗膳食", "options": {"A": "低蛋白膳食", "B": "软食", "C": "普通膳食", "D": "半流质膳食", "E": "流质膳食"}, "answer": "A", "page": 70, "analysis": "高热能膳食、低热能膳食；高蛋白膳食、低蛋白膳食；低脂膳食、低饱和脂肪低胆固醇膳食；低盐膳食、无盐膳食、低钠膳食；生酮膳食；少渣膳食、高纤维膳食；……", "analysisSource": "第72页·（四）简答题答案"}, {"id": "ch08-17", "chapter": "第8章 医院膳食", "number": "17", "stem": "习惯性便秘病人应选用下列哪种膳食", "options": {"A": "低盐膳食", "B": "少渣膳食", "C": "高脂肪膳食", "D": "高纤维素膳食", "E": "高蛋白膳食"}, "answer": "D", "page": 70, "analysis": null, "analysisSource": null}, {"id": "ch08-18", "chapter": "第8章 医院膳食", "number": "18", "stem": "消化道溃疡病人应选用哪种膳食", "options": {"A": "少渣膳食", "B": "膳食纤维多的膳食", "C": "高脂肪膳食", "D": "适量带有刺激性的食物", "E": "少量多餐，无须定时定量"}, "answer": "A", "page": 70, "analysis": null, "analysisSource": null}, {"id": "ch08-19", "chapter": "第8章 医院膳食", "number": "19", "stem": "下列哪种病人不适于高蛋白膳食", "options": {"A": "烧伤", "B": "低蛋白血症", "C": "氮质血症", "D": "恶性肿瘤", "E": "孕妇乳母"}, "answer": "C", "page": 70, "analysis": null, "analysisSource": null}, {"id": "ch08-20", "chapter": "第8章 医院膳食", "number": "20", "stem": "术前病人的营养补充最好选择", "options": {"A": "高蛋白膳食", "B": "粗细粮搭配食用", "C": "低盐膳食", "D": "低胆固醇膳食", "E": "高热能、高维生素膳食"}, "answer": "A", "page": 71, "analysis": null, "analysisSource": null}, {"id": "ch08-21", "chapter": "第8章 医院膳食", "number": "21", "stem": "下列哪项属于试验膳食", "options": {"A": "低胆固醇膳食", "B": "高蛋白膳食", "C": "低盐膳食", "D": "低纤维素少渣膳食", "E": "肌酐试验膳食"}, "answer": "E", "page": 71, "analysis": "口服葡萄糖耐量试验膳食  代谢试验膳食  隐血试验膳食  肌酐试验饮食  干膳食", "analysisSource": "第71页·（二）填空题答案"}, {"id": "ch08-22", "chapter": "第8章 医院膳食", "number": "22", "stem": "采用隐血试验膳食的病人在试验期3日内，应禁食下列哪些食物", "options": {"A": "奶类食品", "B": "猪肝绿色蔬菜", "C": "黄豆制品", "D": "白萝卜菜花", "E": "西红柿土豆"}, "answer": "B", "page": 71, "analysis": null, "analysisSource": null}, {"id": "ch08-23", "chapter": "第8章 医院膳食", "number": "23", "stem": "隐血试验膳食适用对象是", "options": {"A": "疑有消化道溃疡出血患者", "B": "胆结石患者", "C": "疑有肠道肿瘤者", "D": "甲状腺功能检查者", "E": "糖耐量异常患者"}, "answer": "A", "page": 71, "analysis": null, "analysisSource": null}, {"id": "ch08-24", "chapter": "第8章 医院膳食", "number": "24", "stem": "钾钠定量试验膳食主要用于诊断", "options": {"A": "高血压", "B": "糖尿病", "C": "慢性肾功能不全", "D": "甲状腺功能亢进", "E": "原发性醛固酮增多症"}, "answer": "E", "page": 71, "analysis": null, "analysisSource": null}, {"id": "ch09-1", "chapter": "第9章 营养支持", "number": "1", "stem": "围手术期重度营养不良的患者，连续5～10天以上经口摄食不能满足患者营养需求的60%时，应给予的营养支持方式为", "options": {"A": "肠外营养", "B": "胃造口", "C": "经口少量进食", "D": "直肠营养", "E": "空肠造口"}, "answer": "A", "page": 73, "analysis": "肠外营养（PN）：指经静脉途径为无法经消化道摄取或经消化道摄取营养物不能满足自身代谢需要的患者提供包括氨基酸、脂肪、碳水化合物、维生素及矿物质在内的营养素，以促进合成代谢、抑制分解代谢，维持机体组织、器官的结构和功能。", "analysisSource": "第75页·（一）名词解释"}, {"id": "ch09-2", "chapter": "第9章 营养支持", "number": "2", "stem": "管饲引起腹泻的原因有", "options": {"A": "营养液温度37℃左右", "B": "乳糖不耐受", "C": "喂养速度太慢", "D": "营养液浓度太低", "E": "卧床"}, "answer": "B", "page": 73, "analysis": "乳糖耐受不良", "analysisSource": "第77页·（四）简答题答案"}, {"id": "ch09-3", "chapter": "第9章 营养支持", "number": "3", "stem": "对肠外营养描述不正确的是", "options": {"A": "常用于肠道梗阻患者", "B": "安全，无并发症", "C": "直接由静脉输入各种营养物质", "D": "可通过周围静脉和中心静脉途径输入营养物质", "E": "糖类是静脉营养中主要的热能物质"}, "answer": "B", "page": 73, "analysis": "根据其性质和发生的原因可归纳为技术性、代谢性、感染性和肠道并发症四类。多数并发症是可以预防和治疗的。", "analysisSource": "第76页·（四）简答题答案"}, {"id": "ch09-4", "chapter": "第9章 营养支持", "number": "4", "stem": "对于术后恢复期患者，胃肠功能尚可，营养支持以________方式最好", "options": {"A": "肠外联合肠内营养", "B": "周围静脉营养", "C": "中心静脉营养", "D": "肠外营养", "E": "肠内营养"}, "answer": "E", "page": 73, "analysis": "肠外营养（PN）与肠内营养（EN）两者之间优先选择 EN。", "analysisSource": "第77页·（四）简答题答案"}, {"id": "ch09-5", "chapter": "第9章 营养支持", "number": "5", "stem": "小肠大部分切除术后第1天应采用的营养支持方式为", "options": {"A": "胃造口", "B": "肠外营养", "C": "口服饮食", "D": "空肠造口", "E": "管饲肠内营养"}, "answer": "B", "page": 73, "analysis": "小肠广泛切除术后4～6周的病人。", "analysisSource": "第76页·（四）简答题答案"}, {"id": "ch09-6", "chapter": "第9章 营养支持", "number": "6", "stem": "经鼻胃管喂养常见的并发症有", "options": {"A": "气胸", "B": "吸入性肺炎", "C": "电解质紊乱", "D": "糖代谢紊乱", "E": "肝损害"}, "answer": "B", "page": 73, "analysis": null, "analysisSource": null}, {"id": "ch09-7", "chapter": "第9章 营养支持", "number": "7", "stem": "为避免配置好的胃肠营养液污染、变质，下列哪项举措不正确", "options": {"A": "营养液应现配现用", "B": "保持调配容器的清洁、无菌", "C": "持续滴注的营养液在室温下放置时间应小于6～8小时", "D": "每天更换输液管道、袋或瓶", "E": "暂不用的营养液常温保存，48小时内用完"}, "answer": "E", "page": 74, "analysis": "4 ℃　24 小时", "analysisSource": "第75页·（三）填空题答案"}, {"id": "ch09-8", "chapter": "第9章 营养支持", "number": "8", "stem": "关于肠外营养液成分的描述正确的是", "options": {"A": "住院病人其热氮比为（100～150）kcal：1 g", "B": "氨基酸是肠外营养的唯一氮源", "C": "应每天常规给予水溶性、脂溶性维生素", "D": "多以葡萄糖作为单一能源", "E": "25%的葡萄糖溶液渗透压不高"}, "answer": "B", "page": 74, "analysis": null, "analysisSource": null}, {"id": "ch09-9", "chapter": "第9章 营养支持", "number": "9", "stem": "肠内营养对比肠外营养的优势不包括下列哪种情况", "options": {"A": "符合生理", "B": "维护肠屏障功能", "C": "避免电解质紊乱", "D": "维护肝功能", "E": "费用更低"}, "answer": "C", "page": 74, "analysis": null, "analysisSource": null}, {"id": "ch09-10", "chapter": "第9章 营养支持", "number": "10", "stem": "“全合一”肠外营养混合液中不包括哪种物质", "options": {"A": "微量元素", "B": "维生素（水溶性和脂溶性）", "C": "三大主要营养素（葡萄糖、脂肪乳、氨基酸或蛋白质）", "D": "抗生素", "E": "水和电解质"}, "answer": "D", "page": 74, "analysis": "按下列顺序进行配置：①将电解质、水溶性维生素、微量元素、胰岛素等加入氨基酸或葡萄糖溶液中；②磷酸盐加入另一瓶氨基酸或葡萄糖溶液中；③脂溶性维生素加入脂肪乳剂中；……⑤最后加入脂肪乳剂，并不断轻轻摇动使之尽快均匀混合。", "analysisSource": "第76页·（四）简答题答案"}, {"id": "ch10-1", "chapter": "第10章 食物与药物的相互作用", "number": "1", "stem": "影响食物与药物相互作用的因素有", "options": {"A": "年龄", "B": "遗传因素", "C": "疾病因素", "D": "药物剂型", "E": "以上都是"}, "answer": "E", "page": 78, "analysis": null, "analysisSource": null}, {"id": "ch10-2", "chapter": "第10章 食物与药物的相互作用", "number": "2", "stem": "服用单胺氧化酶抑制剂类药物时，食用以下哪种食物可能会引起酪胺反应", "options": {"A": "红酒", "B": "发酵腌制食品", "C": "奶酪", "D": "扁豆", "E": "均有"}, "answer": "E", "page": 78, "analysis": "酪胺反应：在食用富含酪胺食物（奶酪、扁豆、发酵腌制食品以及红葡萄酒）同时服用单胺氧化酶抑制剂类药物，会产生头痛、恶心、呕吐、胸闷、不安、心悸和血压升高等症状，严重时可发生血压剧增和脑血管破裂的现象。", "analysisSource": "第79页·（一）名词解释"}, {"id": "ch10-3", "chapter": "第10章 食物与药物的相互作用", "number": "3", "stem": "下列说法正确的是", "options": {"A": "进食或空腹对药物吸收无影响", "B": "食物中油脂可促进脂溶性药物吸收", "C": "药物剂型及辅料与药物之间无相互作用", "D": "食物中蛋白质、碳水化合物与药物无相互作用", "E": "酒与药物之间只有药动力学上的相互作用，而无药效学上的作用"}, "answer": "B", "page": 78, "analysis": null, "analysisSource": null}, {"id": "ch10-4", "chapter": "第10章 食物与药物的相互作用", "number": "4", "stem": "王女士有严重的抑郁症，五年来一直服用苯环丙胺，某日吃奶酪后发生了急性血压升高，剧烈头疼、心悸、恶心、呕吐、出汗、烦躁等症状，该现象称为", "options": {"A": "面红反应", "B": "双硫仑反应", "C": "低血糖反应", "D": "酪胺反应", "E": "两相反应"}, "answer": "D", "page": 78, "analysis": "酪胺反应：在食用富含酪胺食物（奶酪、扁豆、发酵腌制食品以及红葡萄酒）同时服用单胺氧化酶抑制剂类药物，会产生头痛、恶心、呕吐、胸闷、不安、心悸和血压升高等症状，严重时可发生血压剧增和脑血管破裂的现象。", "analysisSource": "第79页·（一）名词解释"}, {"id": "ch10-5", "chapter": "第10章 食物与药物的相互作用", "number": "5", "stem": "服用头孢类抗生素后饮酒，极易发生下列哪种严重的毒副作用", "options": {"A": "面红反应", "B": "双硫仑反应", "C": "低血糖反应", "D": "酪胺反应", "E": "两相反应"}, "answer": "B", "page": 78, "analysis": "双硫仑反应：某些抑制乙醛脱氢酶或乙醇氧化酶的药物（以双硫仑为代表）与酒精同时摄入，发生面色潮红、头痛心悸、出汗、恶心、呕吐、胸腹疼痛不适以及低血压等现象。", "analysisSource": "第79页·（一）名词解释"}, {"id": "ch11-1", "chapter": "第11章 营养与烧伤患者", "number": "1", "stem": "《临床诊疗指南 肠外肠内营养学手册》认为，烧伤创面修复需要蛋白质。在严重烧伤创面愈合前，可给予蛋白质________g/（kg·d）", "options": {"A": "2", "B": "1.5", "C": "2.5", "D": "3", "E": "1"}, "answer": "A", "page": 80, "analysis": null, "analysisSource": null}, {"id": "ch11-2", "chapter": "第11章 营养与烧伤患者", "number": "2", "stem": "烧伤患者在2天后进入分解代谢旺盛期，此时创面坏死组织逐渐脱痂，很容易发生创面细菌感染，甚至出现全身感染。此期应注意提供________膳食，并逐渐增加蛋白质和能量，纠正负氮平衡，促进创面修复", "options": {"A": "高热量", "B": "高蛋白质", "C": "高维生素", "D": "高矿物质", "E": "高脂肪高维生素"}, "answer": "C", "page": 80, "analysis": null, "analysisSource": null}, {"id": "ch11-3", "chapter": "第11章 营养与烧伤患者", "number": "3", "stem": "烧伤休克期患者应激反应严重，此时以静脉补液为主，主要补充水及电解质、多种维生素，采用肠外营养可经中心静脉插管输入以高渗葡萄糖（25%）和高浓度氨基酸溶液为主的静脉营养液。每日可通过中心静脉供给的能量为", "options": {"A": "3 000～5 000 kcal", "B": "2 000～3 000 kcal", "C": "2 500～3 500 kcal", "D": "1 500～3 000 kcal", "E": "2 000～3 500 kcal"}, "answer": "A", "page": 80, "analysis": null, "analysisSource": null}, {"id": "ch12-1", "chapter": "第12章 营养与手术和短肠综合征", "number": "1", "stem": "通常而言，围手术期为", "options": {"A": "术前14天至术后7天", "B": "术前7天至术后14天", "C": "术前5天至术后14天", "D": "术前3天至术后7天", "E": "术前7天至术后7天"}, "answer": "B", "page": 83, "analysis": null, "analysisSource": null}, {"id": "ch12-2", "chapter": "第12章 营养与手术和短肠综合征", "number": "2", "stem": "手术前营养供给的三大产能物质所占比例", "options": {"A": "碳水化合物55%，蛋白质20%～25%，脂肪15%～20%", "B": "碳水化合物45%，蛋白质25%～35%，脂肪25%～30%", "C": "碳水化合物65%，蛋白质15%～20%，脂肪15%～20%", "D": "碳水化合物65%，蛋白质25%～30%，脂肪10%～20%", "E": "碳水化合物55%，蛋白质15%～20%，脂肪25%～30%"}, "answer": "C", "page": 83, "analysis": "碳水化合物作为主要的能量来源，应占每日总能量的65%。脂肪略低于正常人，应占每日总能量的15%～20%。蛋白质供应必须充足，应占每日总能量的15%～20%，或按1.5～2.0 g/（kg·d）计算，其中50%以上应为优质蛋白质。", "analysisSource": "第86页·（五）案例分析答案"}, {"id": "ch12-3", "chapter": "第12章 营养与手术和短肠综合征", "number": "3", "stem": "参照ESPEN指南，术前营养不良的规范治疗应遵循五阶梯治疗原则，其中最基础的措施是", "options": {"A": "饮食+营养教育", "B": "全肠内营养", "C": "口服营养补充剂", "D": "部分肠外营养", "E": "全肠外营养"}, "answer": "A", "page": 83, "analysis": null, "analysisSource": null}, {"id": "ch12-4", "chapter": "第12章 营养与手术和短肠综合征", "number": "4", "stem": "短肠综合征在临床分为三期，其中以腹泻为主要症状的发生在", "options": {"A": "术后2年", "B": "术后6个月", "C": "术后1年", "D": "术后2个月", "E": "术后15个月"}, "answer": "D", "page": 84, "analysis": null, "analysisSource": null}, {"id": "ch13-1", "chapter": "第13章 营养与呼吸系统疾病", "number": "1", "stem": "以下关于营养不良对呼吸系统疾病的影响正确的是", "options": {"A": "营养不良患者的肺部结构功能不会发生改变", "B": "营养不良患者的肺组织损伤修复能力不会受损", "C": "营养不良会使肺表面活性物质合成障碍", "D": "营养不良患者的通气调节反射与营养状况良好的人一样", "E": "营养不良患者的肺部感染概率与营养状况良好的人一样"}, "answer": "C", "page": 87, "analysis": null, "analysisSource": null}, {"id": "ch13-2", "chapter": "第13章 营养与呼吸系统疾病", "number": "2", "stem": "以下不属于结核病代谢特点的是", "options": {"A": "消耗大", "B": "营养摄入量不足", "C": "营养不良", "D": "体重减轻", "E": "正氮平衡"}, "answer": "E", "page": 87, "analysis": null, "analysisSource": null}, {"id": "ch13-3", "chapter": "第13章 营养与呼吸系统疾病", "number": "3", "stem": "对于呼吸衰竭患者营养支持的说法错误的是", "options": {"A": "呼吸衰竭病人静脉输注葡萄糖需注意输注量和速度", "B": "避免过多碳水化合物摄入导致的酮症及肺通气负担", "C": "补充足量优质蛋白", "D": "增加脂肪摄入", "E": "注意补充维生素A"}, "answer": "D", "page": 87, "analysis": null, "analysisSource": null}, {"id": "ch14-1", "chapter": "第14章 营养与循环系统疾病", "number": "1", "stem": "高脂血症与饮食因素的关系中，不正确的是", "options": {"A": "膳食总脂肪摄入量是影响血浆胆固醇水平的主要因素", "B": "亚油酸、亚麻酸可升高血浆胆固醇和低密度脂蛋白的水平", "C": "饱和脂肪酸可以显著升高血浆胆固醇和低密度脂蛋白的水平", "D": "多不饱和脂肪酸可使血浆胆固醇和低密度脂蛋白的水平降低", "E": "反式脂肪酸可以显著升高血浆胆固醇和低密度脂蛋白的水平"}, "answer": "B", "page": 90, "analysis": "近年研究表明，膳食脂肪的种类对动脉粥样硬化的影响更为重要。饱和脂肪酸是导致血胆固醇升高的主要脂肪酸。……长链多不饱和脂肪酸，尤其是n-3与n-6系列多不饱和脂肪酸在防治动脉粥样硬化方面起重要作用。", "analysisSource": "第93页·（三）简答题答案"}, {"id": "ch14-2", "chapter": "第14章 营养与循环系统疾病", "number": "2", "stem": "动脉粥样硬化患者", "options": {"A": "控制胆固醇摄入，不必限制碳水化合物摄入", "B": "蛋白质对胆固醇转运无益", "C": "维持理想的体重", "D": "B族维生素有促进能量利用的功能，所以应该限制", "E": "可以增加反式脂肪酸摄入"}, "answer": "C", "page": 90, "analysis": "以平衡膳食为基础，保持理想体重，控制总能量摄入。", "analysisSource": "第92页·（三）简答题答案"}, {"id": "ch14-3", "chapter": "第14章 营养与循环系统疾病", "number": "3", "stem": "心肌梗死营养治疗原则是", "options": {"A": "低能量、低碳水化合物、低脂肪", "B": "低能量、低糖、低胆固醇", "C": "低盐、低脂肪、低胆固醇、少食多餐", "D": "低能量、低脂肪、高蛋白", "E": "低能量、低糖、高蛋白"}, "answer": "C", "page": 91, "analysis": "限制热量摄入、减轻心脏负担。急性心梗伴心功能不全，发病初期以流质为主，每日少量多餐。病情好转后逐步过渡到半流食、低脂软食。", "analysisSource": "第92页·（三）简答题答案"}, {"id": "ch14-4", "chapter": "第14章 营养与循环系统疾病", "number": "4", "stem": "高血压营养治疗不正确的是", "options": {"A": "适量控制能量", "B": "适量控制食盐量", "C": "降低脂肪和胆固醇摄入", "D": "利尿排钾", "E": "控制饮酒"}, "answer": "D", "page": 91, "analysis": null, "analysisSource": null}, {"id": "ch14-5", "chapter": "第14章 营养与循环系统疾病", "number": "5", "stem": "高血压饮食禁忌食品是", "options": {"A": "腌制品、浓茶、咖啡", "B": "牛奶、鱼、虾", "C": "豆制品", "D": "芹菜、胡萝卜", "E": "海带、木耳"}, "answer": "A", "page": 91, "analysis": "减少钠盐的摄入，烹调时使用控盐勺，减少味精、酱油等调味品用量，少食或不食含钠盐量较高的加工食品，如咸菜、火腿肠等。", "analysisSource": "第93页·（四）案例分析答案"}, {"id": "ch14-6", "chapter": "第14章 营养与循环系统疾病", "number": "6", "stem": "充血性心力衰竭营养治疗原则", "options": {"A": "少量多餐、控制能量、限盐、增加蛋白质", "B": "少量多餐、控制能量、限盐、限水、增加维生素和矿物质", "C": "控制能量、低脂肪、低胆固醇", "D": "控制能量、低脂肪、高蛋白", "E": "低能量、低糖、低胆固醇"}, "answer": "B", "page": 91, "analysis": null, "analysisSource": null}, {"id": "ch14-7", "chapter": "第14章 营养与循环系统疾病", "number": "7", "stem": "动脉粥样硬化营养治疗不正确的是", "options": {"A": "能量控制以维持理想体重为宜", "B": "脂肪供给占总能量的25%，最多不超过30%", "C": "限制胆固醇摄入，治疗膳食中不应超过200 mg/d", "D": "选用复合碳水化合物，占能量60%", "E": "保证充足的膳食纤维摄入"}, "answer": "B", "page": 91, "analysis": null, "analysisSource": null}, {"id": "ch15-1", "chapter": "第15章 营养与消化道疾病", "number": "1", "stem": "以下对影响胃食管反流的膳食营养因素描述错误的是", "options": {"A": "蛋白质可以降低下食管括约肌的抗反流功能", "B": "巧克力、咖啡、酒精会增加胃食管反流", "C": "含脂肪高的食物会降低下食管括约肌的抗反流功能", "D": "酸性或辛辣食物刺激性强，易引起胃食管部的烧灼感", "E": "食管括约肌松弛的患者不宜吃高脂肪食物"}, "answer": "A", "page": 94, "analysis": null, "analysisSource": null}, {"id": "ch15-2", "chapter": "第15章 营养与消化道疾病", "number": "2", "stem": "胃食管反流患者的宏量营养素摄入原则是", "options": {"A": "高蛋白质、高脂肪、低碳水化合物", "B": "适量蛋白质、低脂肪、充足碳水化合物", "C": "适量蛋白质、高脂肪、充足碳水化合物", "D": "低蛋白质、低脂肪、充足碳水化合物", "E": "低蛋白质、高脂肪、低碳水化合物"}, "answer": "B", "page": 94, "analysis": "适量摄入蛋白质。减少脂肪摄入。充足的碳水化合物。", "analysisSource": "第97页·（三）简答题答案"}, {"id": "ch15-3", "chapter": "第15章 营养与消化道疾病", "number": "3", "stem": "以下五组食物最适合胃食管反流患者吃的是", "options": {"A": "巧克力、奶油蛋糕、黄油饼干", "B": "低脂牛奶、豆浆、鲜榨果汁", "C": "油炸豆腐、腌咸肉、烤肠", "D": "咖啡、浓茶、果醋饮料", "E": "烤鸡皮、炸猪排、蹄膀汤"}, "answer": "B", "page": 94, "analysis": null, "analysisSource": null}, {"id": "ch15-4", "chapter": "第15章 营养与消化道疾病", "number": "4", "stem": "以下符合急性胃炎的营养代谢变化特点的是", "options": {"A": "能量代谢呈正平衡状态", "B": "电解质代谢紊乱", "C": "不易缺乏维生素", "D": "机体水分排泄减少", "E": "以上都不是"}, "answer": "B", "page": 95, "analysis": null, "analysisSource": null}, {"id": "ch15-5", "chapter": "第15章 营养与消化道疾病", "number": "5", "stem": "下列急性胃炎的营养治疗原则错误的是", "options": {"A": "急性期应卧床休息", "B": "发病24～48小时内禁食", "C": "急性期症状缓解后可进食豆浆", "D": "如呕吐、腹泻时要及时补充糖盐水", "E": "缓解期进食低脂少渣膳食"}, "answer": "C", "page": 95, "analysis": null, "analysisSource": null}, {"id": "ch15-6", "chapter": "第15章 营养与消化道疾病", "number": "6", "stem": "下列五组食物符合慢性浅表性胃炎患者选择的是", "options": {"A": "寿司、煎鸡蛋、鱼汤", "B": "苏打饼干、牛奶、豆腐", "C": "巧克力面包、苹果、咖啡", "D": "米饭、炸猪排、拌黄瓜", "E": "黄油曲奇、煎鱼柳、奶油蘑菇汤"}, "answer": "B", "page": 95, "analysis": "适量食用牛奶或奶制品；主食宜选用易消化的淀粉类。", "analysisSource": "第97页·（三）简答题答案"}, {"id": "ch15-7", "chapter": "第15章 营养与消化道疾病", "number": "7", "stem": "下列饮食习惯中促进消化性溃疡发生发展的是", "options": {"A": "喜欢吃冷饮、生食的", "B": "喜欢吃很辣的食物", "C": "经常因为情绪不好靠吃的方式发泄", "D": "长期酗酒", "E": "以上都是"}, "answer": "E", "page": 95, "analysis": null, "analysisSource": null}, {"id": "ch15-8", "chapter": "第15章 营养与消化道疾病", "number": "8", "stem": "消化性溃疡患者营养不良的原因是", "options": {"A": "进食量减少", "B": "消化能力减弱", "C": "限制饮食", "D": "胃黏膜受损", "E": "以上都是"}, "answer": "E", "page": 95, "analysis": null, "analysisSource": null}, {"id": "ch15-9", "chapter": "第15章 营养与消化道疾病", "number": "9", "stem": "消化性溃疡患者营养治疗的目的是", "options": {"A": "减少和缓冲胃酸分泌", "B": "修复损伤的黏膜组织", "C": "促进溃疡面的愈合", "D": "A+B", "E": "A+B+C"}, "answer": "E", "page": 95, "analysis": null, "analysisSource": null}, {"id": "ch15-10", "chapter": "第15章 营养与消化道疾病", "number": "10", "stem": "炎症性肠病患者的常见表现是", "options": {"A": "消瘦体型", "B": "水及电解质紊乱", "C": "能量蛋白质营养不良", "D": "贫血、骨质疏松", "E": "以上都是"}, "answer": "E", "page": 95, "analysis": null, "analysisSource": null}, {"id": "ch15-11", "chapter": "第15章 营养与消化道疾病", "number": "11", "stem": "以下符合炎症性肠病患者蛋白质供给原则的是", "options": {"A": "0.6～0.8 g/kg", "B": "0.8～1.0 g/kg", "C": "1.0～1.5 g/kg", "D": "1.5～2.0 g/kg", "E": ">2.0 g/kg"}, "answer": "D", "page": 95, "analysis": null, "analysisSource": null}, {"id": "ch15-12", "chapter": "第15章 营养与消化道疾病", "number": "12", "stem": "炎症性肠病患者应适当补充富含必需脂肪酸的食物，下列哪组符合", "options": {"A": "黄油", "B": "亚麻籽油", "C": "猪油", "D": "椰子油", "E": "奶油"}, "answer": "B", "page": 95, "analysis": null, "analysisSource": null}, {"id": "ch15-13", "chapter": "第15章 营养与消化道疾病", "number": "13", "stem": "下列哪种腹泻类型是因食物消化不良引起的", "options": {"A": "渗透性腹泻", "B": "分泌性腹泻", "C": "渗出性腹泻", "D": "胃肠动力失常性腹泻", "E": "以上都不是"}, "answer": "A", "page": 95, "analysis": null, "analysisSource": null}, {"id": "ch15-14", "chapter": "第15章 营养与消化道疾病", "number": "14", "stem": "腹泻急性期的患者宜选择下列哪组食物", "options": {"A": "炒饭、冬瓜排骨汤、拌黄豆芽", "B": "鸡汤面疙瘩、醋熘白菜、盐水鸭", "C": "米汤、稀藕粉、脱脂奶", "D": "水饺、上汤菠菜、红烧鱼", "E": "以上都可以"}, "answer": "C", "page": 96, "analysis": "急性期应采用清流质食物，如可选用米汤、去油肉汤、稀藕粉等。", "analysisSource": "第98页·（四）案例分析答案"}, {"id": "ch15-15", "chapter": "第15章 营养与消化道疾病", "number": "15", "stem": "下列哪种便秘类型与饮食无关", "options": {"A": "痉挛性便秘", "B": "梗阻性便秘", "C": "无力性便秘", "D": "A+C", "E": "A+B+C"}, "answer": "B", "page": 96, "analysis": null, "analysisSource": null}, {"id": "ch15-16", "chapter": "第15章 营养与消化道疾病", "number": "16", "stem": "无力性便秘患者宜补充下列哪种营养素", "options": {"A": "蛋白质", "B": "水", "C": "葡萄糖", "D": "膳食纤维", "E": "B+D"}, "answer": "E", "page": 96, "analysis": null, "analysisSource": null}, {"id": "ch16-1", "chapter": "第16章 营养与肝胆胰疾病", "number": "1", "stem": "下列不属于急性肝炎营养治疗目的的是", "options": {"A": "保护肝脏", "B": "促进肝细胞再生", "C": "促进肝功能恢复", "D": "抗病毒损伤肝脏", "E": "避免加重肝脏负担和损伤"}, "answer": "D", "page": 99, "analysis": null, "analysisSource": null}, {"id": "ch16-2", "chapter": "第16章 营养与肝胆胰疾病", "number": "2", "stem": "胆石症患者应避免食用下列哪种食物", "options": {"A": "油煎蛋", "B": "豆腐", "C": "香菇", "D": "黄花菜", "E": "土豆"}, "answer": "A", "page": 99, "analysis": "低脂肪　低胆固醇", "analysisSource": "第100页·（二）填空题答案"}, {"id": "ch16-3", "chapter": "第16章 营养与肝胆胰疾病", "number": "3", "stem": "肝硬化患者最突出的营养代谢变化是", "options": {"A": "脂肪合成代谢降低", "B": "出现高胰岛素血症", "C": "机体微量元素降低", "D": "维生素的吸收和代谢功能降低", "E": "氨基酸代谢出现异常"}, "answer": "E", "page": 99, "analysis": null, "analysisSource": null}, {"id": "ch17-1", "chapter": "第17章 营养与肾脏疾病", "number": "1", "stem": "急性肾衰竭少尿期后尿量逐渐增加，当每日尿量超过________时，即进入多尿期", "options": {"A": "400 mL", "B": "50 mL", "C": "3 000 mL", "D": "500 mL", "E": "6 000 mL"}, "answer": "D", "page": 101, "analysis": null, "analysisSource": null}, {"id": "ch17-2", "chapter": "第17章 营养与肾脏疾病", "number": "2", "stem": "慢性肾炎尿毒症产生致命性危险的因素是", "options": {"A": "高镁血症", "B": "低钠血症", "C": "低钾血症", "D": "高钾血症", "E": "低钙血症"}, "answer": "D", "page": 101, "analysis": "密切观察高钾血症的征象，如有高钾血症，应限制含钾高的食物，并积极预防感染，及时纠正代谢性酸中毒，禁止输入库血。", "analysisSource": "第104页·（四）案例分析答案"}, {"id": "ch17-3", "chapter": "第17章 营养与肾脏疾病", "number": "3", "stem": "慢性尿毒症的饮食治疗，应给予", "options": {"A": "低脂肪高蛋白", "B": "高糖高蛋白", "C": "低脂肪低蛋白", "D": "低糖低蛋白", "E": "高糖"}, "answer": "C", "page": 101, "analysis": "饮食宜清淡、易消化，食物应富含B族维生素、维生素C、叶酸和钙质等。嘱病人优质低蛋白饮食，尽量少摄入植物蛋白。给予病人充足的热量，主要由碳水化合物和脂肪供给……", "analysisSource": "第103页·（四）案例分析答案"}, {"id": "ch17-4", "chapter": "第17章 营养与肾脏疾病", "number": "4", "stem": "肾病患者少尿的判断标准是：24小时排尿量少于", "options": {"A": "<1 000 mL", "B": "<800 mL", "C": "<600 mL", "D": "<500 mL", "E": "<400 mL"}, "answer": "E", "page": 101, "analysis": null, "analysisSource": null}, {"id": "ch18-1", "chapter": "第18章 营养与代谢性疾病", "number": "1", "stem": "糖尿病营养治疗的目的是", "options": {"A": "达到并维持理想的血糖水平", "B": "减轻胰岛β细胞负荷", "C": "维持合理体重", "D": "减少心血管疾病的危险因素", "E": "以上都是"}, "answer": "E", "page": 106, "analysis": null, "analysisSource": null}, {"id": "ch18-2", "chapter": "第18章 营养与代谢性疾病", "number": "2", "stem": "以下哪一项不符合肥胖症限制能量平衡膳食（CRD）营养治疗原则", "options": {"A": "每日摄入能量低于800 kcal的膳食", "B": "每日脂肪控制在总能量的20%～30%", "C": "摄入食盐3～6 g/d为宜，限制嘌呤摄入", "D": "碳水化合物供给占总能量40%～55%为宜", "E": "适当多食富含维生素和膳食纤维的蔬菜、水果"}, "answer": "A", "page": 106, "analysis": null, "analysisSource": null}, {"id": "ch18-3", "chapter": "第18章 营养与代谢性疾病", "number": "3", "stem": "成年轻度肥胖者减体重的适宜速度为", "options": {"A": "每天1.0～1.5 kg", "B": "每周1.0～1.5 kg", "C": "每周0.5～1.0 kg", "D": "每月0.5～1.0 kg", "E": "每天0.5～1.0 kg"}, "answer": "D", "page": 106, "analysis": null, "analysisSource": null}, {"id": "ch18-4(1)", "chapter": "第18章 营养与代谢性疾病", "number": "4(1)", "stem": "某女性，45岁，体检结果显示体重68 kg，身高160 cm，甘油三酯4.5 mmol/L（参考值0.56～1.7 mmol/L），胆固醇5.1 mmol/L（参考值2.33～5.7 mmol/L），血压82/135 mmHg。(1) 此女性BMI值为", "options": {"A": "≥28.0", "B": "24.0～27.9", "C": "18.5～23.9", "D": "18.0～18.4", "E": "<18.5"}, "answer": "B", "page": 106, "analysis": null, "analysisSource": null}, {"id": "ch18-4(2)", "chapter": "第18章 营养与代谢性疾病", "number": "4(2)", "stem": "某女性，45岁，体检结果显示体重68 kg，身高160 cm，甘油三酯4.5 mmol/L（参考值0.56～1.7 mmol/L），胆固醇5.1 mmol/L（参考值2.33～5.7 mmol/L），血压82/135 mmHg。(2) 此女性营养状况应判断为", "options": {"A": "肥胖", "B": "消瘦", "C": "超重", "D": "正常", "E": "严重肥胖"}, "answer": "C", "page": 106, "analysis": null, "analysisSource": null}, {"id": "ch18-5", "chapter": "第18章 营养与代谢性疾病", "number": "5", "stem": "嘌呤含量较高（每100g嘌呤含量为75～150 mg）的食物包括", "options": {"A": "卷心菜、芹菜、番茄", "B": "猪肉、牛肉、鸡汤", "C": "南瓜、山芋、土豆", "D": "馒头、面条、玉米", "E": "牛奶、酸奶、奶酪"}, "answer": "B", "page": 106, "analysis": null, "analysisSource": null}, {"id": "ch18-6", "chapter": "第18章 营养与代谢性疾病", "number": "6", "stem": "对于痛风急性期患者，下列饮食缓解措施不当的是", "options": {"A": "选择低嘌呤的食物", "B": "烹调食物禁用油炸、油煎，宜采用蒸、煮、炖、卤等", "C": "禁用含果糖较高的水果", "D": "禁酒及使用刺激性食物", "E": "每日食盐量不超过6 g"}, "answer": "C", "page": 106, "analysis": null, "analysisSource": null}, {"id": "ch18-7", "chapter": "第18章 营养与代谢性疾病", "number": "7", "stem": "关于糖尿病的营养防治说法正确的是", "options": {"A": "正常体重的糖尿病患者应体重逐渐下降至正常体重的5%左右范围", "B": "糖尿病患者应选择高GI的食物", "C": "饱和脂肪酸有降血脂和预防动脉粥样硬化的作用", "D": "缺锌将会使胰岛素合成减少", "E": "可溶性膳食纤维将使餐后血糖升高"}, "answer": "D", "page": 106, "analysis": null, "analysisSource": null}, {"id": "ch18-8", "chapter": "第18章 营养与代谢性疾病", "number": "8", "stem": "Ⅱ型骨质疏松的好发年龄为", "options": {"A": "30岁以下", "B": "35～40岁", "C": "40～50岁", "D": "女性60岁以上，男性70岁以上", "E": "65岁以上"}, "answer": "D", "page": 107, "analysis": null, "analysisSource": null}, {"id": "ch18-9", "chapter": "第18章 营养与代谢性疾病", "number": "9", "stem": "原发性骨质疏松症的特征为", "options": {"A": "骨量减少", "B": "骨的微观结构不变", "C": "骨的脆性降低", "D": "Ⅰ型为老年性骨质疏松症", "E": "骨力学强度不变"}, "answer": "A", "page": 107, "analysis": "骨质疏松症：是以骨量减少、骨的微观结构退化为特征，骨的脆性增高及骨折危险性增加的一种全身性骨骼疾病。", "analysisSource": "第108页·（一）名词解释"}, {"id": "ch18-10", "chapter": "第18章 营养与代谢性疾病", "number": "10", "stem": "原发性骨质疏松患者补充矿物质最为合理的是", "options": {"A": "只补充钙", "B": "补钙同时补充锌和铜", "C": "应补钙剂至少2 000 mg/d", "D": "大部分食品都含有较高的氟，因此饮食补氟即可", "E": "镁有促进骨生长、维护骨细胞结构与功能的作用，可常规大量补充"}, "answer": "B", "page": 107, "analysis": null, "analysisSource": null}, {"id": "ch18-11", "chapter": "第18章 营养与代谢性疾病", "number": "11", "stem": "最适宜原发性骨质疏松症患者补充锌的食物为", "options": {"A": "牡蛎", "B": "蘑菇", "C": "南瓜", "D": "西瓜", "E": "青菜"}, "answer": "A", "page": 107, "analysis": "贝壳类海产品　红色肉类　动物内脏", "analysisSource": "第48页·（二）填空题答案"}, {"id": "ch18-12", "chapter": "第18章 营养与代谢性疾病", "number": "12", "stem": "原发性骨质疏松症患者补充营养素最为合理的是", "options": {"A": "补充过量蛋白质", "B": "补充过量活性维生素D₃", "C": "应保持蛋白质的负氮平衡", "D": "多食用深色蔬菜和水果", "E": "胶原蛋白补充多多益善"}, "answer": "D", "page": 107, "analysis": null, "analysisSource": null}, {"id": "ch18-13", "chapter": "第18章 营养与代谢性疾病", "number": "13", "stem": "原发性骨质疏松患者每天蛋白质摄入超过100 g可引起", "options": {"A": "负氮平衡", "B": "负钙平衡", "C": "尿钙排泄减少", "D": "骨骼生长迟缓", "E": "体内酸负荷降低"}, "answer": "B", "page": 107, "analysis": null, "analysisSource": null}, {"id": "ch19-1", "chapter": "第19章 营养与癌症", "number": "1", "stem": "大约有________的癌症死亡源自高体重指数、水果和蔬菜摄入量低、缺乏运动、使用烟草及饮酒这五种主要行为和饮食危险因素", "options": {"A": "10%", "B": "20%", "C": "30%", "D": "50%", "E": "70%"}, "answer": "C", "page": 110, "analysis": null, "analysisSource": null}, {"id": "ch19-2", "chapter": "第19章 营养与癌症", "number": "2", "stem": "国际癌症研究机构（IARC）专题工作组在对既往科学文献进行了全面回顾之后，将食用红肉定为________致癌物质", "options": {"A": "1级", "B": "2A级", "C": "2B级", "D": "3级", "E": "4级"}, "answer": "B", "page": 110, "analysis": null, "analysisSource": null}, {"id": "ch19-3", "chapter": "第19章 营养与癌症", "number": "3", "stem": "国际癌症研究机构（IARC）专题工作组将加工肉制品列为对人类致癌（1级），结论是每天食用50克加工肉制品可使罹患结肠直肠癌的风险增加", "options": {"A": "8%", "B": "18%", "C": "48%", "D": "108%", "E": "180%"}, "answer": "B", "page": 110, "analysis": null, "analysisSource": null}, {"id": "ch19-4", "chapter": "第19章 营养与癌症", "number": "4", "stem": "中国营养学会2016年编著出版的《食物与健康——科学证据共识》，采用国际权威机构推荐的评价方法，对食物与健康进行了科学循证，各种食物评价结果显示，全谷物可降低________发病风险", "options": {"A": "肝癌", "B": "肺癌", "C": "前列腺癌", "D": "膀胱癌", "E": "结直肠癌"}, "answer": "E", "page": 110, "analysis": null, "analysisSource": null}, {"id": "ch19-5", "chapter": "第19章 营养与癌症", "number": "5", "stem": "在各类癌症病人中，有________可发生癌症恶病质，在经过化疗、放疗以及各类癌转移者中发生率更高", "options": {"A": "1/3～1/2", "B": "1/3～2/3", "C": "1/3～3/4", "D": "1/4～2/3", "E": "1/2～2/3"}, "answer": "B", "page": 111, "analysis": null, "analysisSource": null}, {"id": "ch19-6", "chapter": "第19章 营养与癌症", "number": "6", "stem": "________是专门为肿瘤患者设计的营养状况评估方法，是一种有效的肿瘤患者特异性营养状况评估工具，是美国营养师协会（ADA）推荐用于肿瘤患者营养评估的首选方法，中国抗癌协会肿瘤营养与支持治疗专业委员会推荐使用", "options": {"A": "NRS2002", "B": "SGA", "C": "PG-SGA", "D": "MNA", "E": "MUST"}, "answer": "C", "page": 111, "analysis": "PG-SGA是专门为肿瘤患者设计的营养状况评估方法，是在SGA基础上发展而成的。", "analysisSource": "第112页·（四）简答题答案"}, {"id": "ch19-7", "chapter": "第19章 营养与癌症", "number": "7", "stem": "PG-SGA积分________为中度营养不良", "options": {"A": "0～1分", "B": "2～3分", "C": "4～8分", "D": "9～11分", "E": "≥12分"}, "answer": "C", "page": 111, "analysis": "根据积分将患者分为0～1分（无营养不良）、2～3分（可以营养不良）、4～8分（中度营养不良）、≥9分（重度营养不良）。", "analysisSource": "第112页·（四）简答题答案"}, {"id": "ch19-8", "chapter": "第19章 营养与癌症", "number": "8", "stem": "流行病学资料表明，结直肠癌及乳腺癌的发病率及死亡率在摄食________地区、国家人群中较高", "options": {"A": "高维生素", "B": "高蛋白质", "C": "高膳食纤维", "D": "高碳水化合物", "E": "高动物蛋白质"}, "answer": "E", "page": 111, "analysis": null, "analysisSource": null}, {"id": "ch19-9", "chapter": "第19章 营养与癌症", "number": "9", "stem": "流行病学资料显示，土壤和植物中的________元素含量与人类各种癌症的死亡率呈负相关", "options": {"A": "铜", "B": "铁", "C": "碘", "D": "硒", "E": "钙"}, "answer": "D", "page": 111, "analysis": null, "analysisSource": null}, {"id": "ch19-10", "chapter": "第19章 营养与癌症", "number": "10", "stem": "WCRF/AICR专家小组2007年的报告认为以下哪类蔬菜很可能降低结直肠癌和胃癌的危险性", "options": {"A": "西红柿", "B": "葱蒜类", "C": "黄瓜", "D": "十字花科", "E": "蘑菇类"}, "answer": "B", "page": 111, "analysis": null, "analysisSource": null}, {"id": "ch20-1", "chapter": "第20章 营养与血液系统疾病", "number": "1", "stem": "以下________可以有效促进非红素铁的吸收", "options": {"A": "维生素C", "B": "草酸盐", "C": "单宁酸", "D": "植酸盐", "E": "维生素D"}, "answer": "A", "page": 115, "analysis": "改善铁和钙的吸收作用。", "analysisSource": "第49页·（四）简答题答案"}];
+const STORAGE_KEY = 'huli-nutrition-mcq-v1';
+const LETTERS = ['A', 'B', 'C', 'D', 'E'];
+
+const qById = new Map(QUESTIONS.map(q => [q.id, q]));
+const chapterById = new Map(CHAPTERS.map(c => [c.id, c]));
+const chapterQuestions = new Map(CHAPTERS.map(c => [c.id, QUESTIONS.filter(q => q.id.startsWith(c.id + '-'))]));
+
+function defaultState() {
+  return { answers: {}, lastChapter: null };
+}
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return defaultState();
+    const parsed = JSON.parse(raw);
+    const answers = {};
+    if (parsed && parsed.answers && typeof parsed.answers === 'object') {
+      for (const [id, a] of Object.entries(parsed.answers)) {
+        if (qById.has(id) && a && LETTERS.includes(a.selected) && typeof a.correct === 'boolean') {
+          answers[id] = { selected: a.selected, correct: a.correct, ts: Number(a.ts) || 0 };
+        }
+      }
+    }
+    const lastChapter = parsed && chapterById.has(parsed.lastChapter) ? parsed.lastChapter : null;
+    return { answers, lastChapter };
+  } catch (e) {
+    return defaultState();
+  }
+}
+
+function persist() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  } catch (e) {
+    /* private mode / file restrictions: keep state in memory */
+  }
+}
+
+let state = loadState();
+let session = null;
+let viewName = 'home';
+
+function esc(value) {
+  return String(value == null ? '' : value).replace(/[&<>"']/g, ch => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[ch]));
+}
+
+function svgIcon(name, size) {
+  const s = size || 18;
+  const icons = {
+    arrowLeft: '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>',
+    arrowRight: '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>',
+    chevron: '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>',
+    leaf: '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c7 0 13-5 14-14-8 0-14 4-14 11 0 1 .2 2 .5 3Z"/><path d="M5 19c2-5 5-8 9-10"/></svg>',
+    book: '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>',
+    refresh: '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.3-6.4L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.3 6.4L3 16"/><path d="M3 21v-5h5"/></svg>',
+    flag: '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>',
+    home: '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9v11h14V9"/></svg>'
+  };
+  return icons[name] || '';
+}
+
+function chapterBadge(ch) {
+  return ch.id === 'ch00' ? '绪' : ch.num;
+}
+
+function chapterStats(chId) {
+  const qs = chapterQuestions.get(chId) || [];
+  let answered = 0, correct = 0, wrong = 0, latest = 0;
+  for (const q of qs) {
+    const a = state.answers[q.id];
+    if (a) {
+      answered++;
+      if (a.correct) correct++; else wrong++;
+      if (a.ts > latest) latest = a.ts;
+    }
+  }
+  const total = qs.length;
+  return {
+    total, answered, correct, wrong, latest,
+    complete: total > 0 && answered === total,
+    inProgress: answered > 0 && answered < total,
+    pct: total ? Math.round(answered / total * 100) : 0
+  };
+}
+
+function overallStats() {
+  let answered = 0, correct = 0, wrong = 0;
+  for (const q of QUESTIONS) {
+    const a = state.answers[q.id];
+    if (a) {
+      answered++;
+      if (a.correct) correct++; else wrong++;
+    }
+  }
+  const total = QUESTIONS.length;
+  const doneChapters = CHAPTERS.filter(c => chapterStats(c.id).complete).length;
+  return {
+    total, answered, correct, wrong, doneChapters,
+    chapterTotal: CHAPTERS.length,
+    pct: total ? Math.round(answered / total * 100) : 0,
+    rate: answered ? Math.round(correct / answered * 100) : 0
+  };
+}
+
+function wrongQuestions(scope) {
+  const ids = scope && scope.type === 'chapter' ? [scope.id] : CHAPTERS.map(c => c.id);
+  const list = [];
+  for (const chId of ids) {
+    for (const q of chapterQuestions.get(chId) || []) {
+      const a = state.answers[q.id];
+      if (a && !a.correct) list.push(q);
+    }
+  }
+  return list;
+}
+
+function findResumeChapter() {
+  if (state.lastChapter) {
+    const st = chapterStats(state.lastChapter);
+    if (st.inProgress) return state.lastChapter;
+  }
+  let best = null;
+  let bestTs = -1;
+  for (const c of CHAPTERS) {
+    const st = chapterStats(c.id);
+    if (st.inProgress && st.latest > bestTs) {
+      bestTs = st.latest;
+      best = c.id;
+    }
+  }
+  if (best) return best;
+  for (const c of CHAPTERS) {
+    if (chapterStats(c.id).answered === 0) return c.id;
+  }
+  return null;
+}
+
+function currentQuestion() {
+  if (!session) return null;
+  const qid = session.queue[session.index];
+  return qById.get(qid) || null;
+}
+
+function showToast(message) {
+  let el = document.querySelector('.toast');
+  if (!el) {
+    el = document.createElement('div');
+    el.className = 'toast';
+    el.setAttribute('role', 'status');
+    document.body.appendChild(el);
+  }
+  el.textContent = message;
+  el.classList.add('show');
+  clearTimeout(showToast._timer);
+  showToast._timer = setTimeout(() => el.classList.remove('show'), 2400);
+}
+
+function topHome() {
+  return `
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <div class="brand-mark">${svgIcon('leaf', 20)}</div>
+          <div class="brand-text">
+            <strong>护理营养学</strong>
+            <span>单选题练习 · 原书配套</span>
+          </div>
+        </div>
+        <span class="top-pill">${CHAPTERS.length} 章 · ${QUESTIONS.length} 题</span>
+      </div>
+    </header>`;
+}
+
+function topQuiz(title, sideText) {
+  return `
+    <header class="topbar">
+      <div class="topbar-inner">
+        <button type="button" class="back-btn" data-action="back" aria-label="返回首页">${svgIcon('arrowLeft', 19)}</button>
+        <div class="page-title">${esc(title)}</div>
+        <span class="topbar-side">${esc(sideText || '')}</span>
+      </div>
+    </header>`;
+}
+
+function renderHome() {
+  viewName = 'home';
+  session = null;
+  const s = overallStats();
+  const resume = findResumeChapter();
+  const resumeHasProgress = resume ? chapterStats(resume).inProgress : false;
+  const allComplete = s.doneChapters === s.chapterTotal;
+  const quickLabel = allComplete ? '已全部完成' : (resumeHasProgress ? '继续练习' : '开始练习');
+  const quickDisabled = allComplete ? ' disabled' : '';
+  const quickChapter = resume || '';
+
+  const chapterCards = CHAPTERS.map(c => {
+    const st = chapterStats(c.id);
+    const cls = st.complete ? ' is-complete' : (st.inProgress ? ' is-progress' : '');
+    const action = st.complete ? '查看结果' : (st.inProgress ? '继续' : '开始');
+    const metaBits = [`${st.total} 题`];
+    if (st.answered > 0) metaBits.push(`已答 ${st.answered}`);
+    if (st.wrong > 0) metaBits.push(`错 ${st.wrong}`);
+    return `
+      <button type="button" class="chapter-card${cls}" data-action="open-chapter" data-chapter="${esc(c.id)}" aria-label="${esc(c.title)}，${action}">
+        <span class="ch-num">${esc(chapterBadge(c))}</span>
+        <span class="ch-main">
+          <span class="ch-title">${esc(c.name)}</span>
+          <span class="ch-meta">${metaBits.map(esc).join('<span class="dot"></span>')}</span>
+          <span class="ch-progress"><i style="width:${st.pct}%"></i></span>
+        </span>
+        <span class="ch-side">
+          <span class="ch-action">${action}</span>
+        </span>
+      </button>`;
+  }).join('');
+
+  document.getElementById('app').innerHTML = `
+    ${topHome()}
+    <main class="home">
+      <section class="hero" aria-label="学习概览">
+        <div class="hero-top">
+          <div>
+            <p class="hero-kicker">HULI YINGYANGXUE · MCQ</p>
+            <h1>把书读薄，<br>把题做<em>透</em>。</h1>
+            <p class="hero-sub">按章节练习，逐题即时判对错；做错的题，收进错题集再练一次。</p>
+          </div>
+          <div class="ring" style="--p:${s.rate}" aria-label="当前正确率 ${s.rate}%">
+            <div class="ring-inner"><b>${s.rate}%</b><span>正确率</span></div>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><b>${s.answered}<small>/ ${s.total}</small></b><span>已答题</span></div>
+          <div class="hero-stat"><b>${s.wrong}</b><span>错题数</span></div>
+          <div class="hero-stat"><b>${s.doneChapters}<small>/ ${s.chapterTotal}</small></b><span>完成章节</span></div>
+        </div>
+      </section>
+
+      <section class="quick" aria-label="快捷操作">
+        <button type="button" class="btn btn-primary" data-action="continue" data-chapter="${esc(quickChapter)}"${quickDisabled}>
+          ${svgIcon('book', 18)} ${quickLabel}
+        </button>
+        <button type="button" class="btn btn-ghost" data-action="open-wrong" data-scope="all" ${s.wrong ? '' : 'disabled'}>
+          ${svgIcon('flag', 18)} 错题集 <span class="badge">${s.wrong}</span>
+        </button>
+      </section>
+
+      <section aria-label="章节练习">
+        <div class="section-head">
+          <h2>章节练习</h2>
+          <span>${CHAPTERS.length} 章 · ${QUESTIONS.length} 题</span>
+        </div>
+        <div class="chapter-list">${chapterCards}</div>
+      </section>
+
+      <footer class="footnote">
+        <p><strong>内容说明：</strong>题目、答案与解析均取自《护理营养学实习与学习指导》（乜金茹、王少康主编，东南大学出版社）。原书对单选题只给出答案字母，未逐题撰写解析；本页“答案解析”只摘录原书已有文字（部分引自其他章节的答案要点，已标注页码与出处），找不到对应原文的题目仅显示答案，未作编写。</p>
+        <div class="footnote-row">
+          <span>仅在本机保存答题记录，不上传任何数据。</span>
+          <button type="button" class="text-btn" data-action="reset-all">${svgIcon('refresh', 13)} 清除全部记录</button>
+        </div>
+      </footer>
+    </main>`;
+}
+
+function renderQuiz(options) {
+  viewName = 'quiz';
+  if (!session) {
+    renderHome();
+    return;
+  }
+  const q = currentQuestion();
+  if (!q) {
+    finishSession();
+    return;
+  }
+  const opts = options || {};
+  const answered = !!session.currentAnswered;
+  const selected = session.currentSelected || null;
+  const correct = !!session.currentCorrect;
+  const isChapterMode = session.mode === 'chapter';
+  const chapter = isChapterMode ? chapterById.get(session.chapterId) : null;
+  const chQuestions = isChapterMode ? (chapterQuestions.get(session.chapterId) || []) : [];
+  const originalIndex = isChapterMode ? chQuestions.findIndex(item => item.id === q.id) : -1;
+  const total = isChapterMode ? chQuestions.length : session.queue.length;
+  const shownNumber = isChapterMode ? (originalIndex >= 0 ? originalIndex + 1 : session.index + 1) : session.index + 1;
+  const pct = total ? Math.round(shownNumber / total * 100) : 0;
+  const listProgress = session.queue.length ? Math.round((session.index + (answered ? 1 : 0)) / session.queue.length * 100) : 0;
+  const progressPct = isChapterMode ? pct : listProgress;
+  const isLast = session.index === session.queue.length - 1;
+  const quizTitle = isChapterMode ? chapter.title : '错题集';
+  const quizSide = isChapterMode ? '单选题' : '错题重做';
+
+  const optionHtml = LETTERS.map(letter => {
+    const text = q.options && q.options[letter];
+    if (text == null) return '';
+    let cls = 'option';
+    if (answered) {
+      if (q.answer === letter) cls += ' is-correct';
+      else if (selected === letter) cls += ' is-wrong';
+      else cls += ' is-dim';
+    }
+    return `
+      <button type="button" class="${cls}" data-action="answer" data-option="${letter}" ${answered ? 'disabled' : ''} aria-label="选项 ${letter}：${esc(text)}">
+        <span class="opt-letter">${letter}</span>
+        <span class="opt-text">${esc(text)}</span>
+      </button>`;
+  }).join('');
+
+  let feedbackHtml = '';
+  if (answered) {
+    const verdictTitle = correct ? '回答正确' : '回答错误';
+    const verdictSub = correct ? '答得不错，继续保持。' : `正确答案是 ${esc(q.answer)}。`;
+    const answerOpt = q.options && q.options[q.answer] ? q.options[q.answer] : '';
+    const qChapter = chapterById.get(q.id.split('-')[0]);
+    const answerKeyPage = qChapter && qChapter.answerKeyPage;
+    const analysisHtml = q.analysis
+      ? `<div class="analysis"><h3>答案解析 · 原书依据</h3>${q.analysisSource ? `<cite class="analysis-source">${esc(q.analysisSource)}</cite>` : ''}<blockquote>${esc(q.analysis)}</blockquote></div>`
+      : `<div class="analysis"><h3>答案解析</h3><p class="no-analysis">原书该题只给出答案字母，未提供逐题文字解析。${answerKeyPage ? `单选答案见第 ${answerKeyPage} 页。` : ''}</p></div>`;
+    feedbackHtml = `
+      <section class="feedback${correct ? '' : ' is-bad'}" aria-live="polite">
+        <div class="feedback-head">
+          <div class="verdict-icon">${correct ? '✓' : '✕'}</div>
+          <div>
+            <p class="verdict-title">${verdictTitle}</p>
+            <p class="verdict-sub">${verdictSub}</p>
+          </div>
+        </div>
+        <div class="answer-key">
+          <span class="label">原书答案</span>
+          <span class="letter">${esc(q.answer)}</span>
+          <span class="opt">${esc(answerOpt)}</span>
+        </div>
+        ${analysisHtml}
+      </section>`;
+  }
+
+  const nextLabel = isLast
+    ? (isChapterMode ? '查看本章结果' : '查看错题结果')
+    : '下一题';
+  const bottomBar = answered ? `
+    <div class="bottom-bar">
+      <div class="bottom-bar-inner">
+        <button type="button" class="btn btn-primary btn-wide" data-action="next">
+          ${nextLabel} ${svgIcon('arrowRight', 18)}
+        </button>
+      </div>
+    </div>` : '';
+
+  const tagHtml = !isChapterMode ? `<span class="q-tag">${esc(q.chapter || '')}</span>` : '';
+  const showPage = q.page ? `<span class="q-page">原书 P${esc(q.page)}</span>` : '';
+
+  document.getElementById('app').innerHTML = `
+    ${topQuiz(quizTitle, quizSide)}
+    <main class="quiz">
+      <div class="quiz-head">
+        <span class="quiz-label">${isChapterMode ? '章节进度' : '错题进度'}</span>
+        <span class="quiz-progress" aria-hidden="true"><i style="width:${progressPct}%"></i></span>
+        <span class="quiz-count">${isChapterMode ? `${shownNumber} / ${total}` : `${session.index + 1} / ${session.queue.length}`}</span>
+      </div>
+      <article class="question-card${answered ? '' : ' reveal'}">
+        <div class="q-meta">
+          <span class="q-num">第 ${esc(q.number)} 题</span>
+          ${tagHtml}
+          ${showPage}
+        </div>
+        <h1 class="q-stem">${esc(q.stem)}</h1>
+        <div class="options">${optionHtml}</div>
+        ${feedbackHtml}
+      </article>
+    </main>
+    ${bottomBar}`;
+
+  if (opts.afterAnswer) {
+    const feedback = document.querySelector('.feedback');
+    if (feedback) {
+      requestAnimationFrame(() => {
+        feedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+    }
+  } else if (opts.keepScroll) {
+    /* keep current position after re-render */
+  } else {
+    window.scrollTo(0, 0);
+  }
+}
+
+function startChapter(chId) {
+  const ch = chapterById.get(chId);
+  if (!ch) return;
+  const st = chapterStats(chId);
+  if (st.complete) {
+    renderChapterResult(chId);
+    return;
+  }
+  const qs = chapterQuestions.get(chId) || [];
+  const queue = qs.filter(q => !state.answers[q.id]).map(q => q.id);
+  if (!queue.length) {
+    renderChapterResult(chId);
+    return;
+  }
+  state.lastChapter = chId;
+  persist();
+  session = {
+    mode: 'chapter',
+    chapterId: chId,
+    queue,
+    index: 0,
+    currentAnswered: false,
+    currentSelected: null,
+    currentCorrect: null,
+    results: [],
+    scope: null
+  };
+  renderQuiz();
+}
+
+function openWrongBook(scope) {
+  const list = wrongQuestions(scope);
+  if (!list.length) {
+    showToast('错题集是空的，先去做题吧');
+    return;
+  }
+  session = {
+    mode: 'wrong',
+    chapterId: scope && scope.type === 'chapter' ? scope.id : null,
+    queue: list.map(q => q.id),
+    index: 0,
+    currentAnswered: false,
+    currentSelected: null,
+    currentCorrect: null,
+    results: [],
+    scope: scope || { type: 'all' },
+    finished: false
+  };
+  renderQuiz();
+}
+
+function handleAnswer(option) {
+  if (!session || session.currentAnswered) return;
+  const q = currentQuestion();
+  if (!q || !LETTERS.includes(option)) return;
+  const isCorrect = option === q.answer;
+  state.answers[q.id] = { selected: option, correct: isCorrect, ts: Date.now() };
+  persist();
+  session.currentAnswered = true;
+  session.currentSelected = option;
+  session.currentCorrect = isCorrect;
+  session.results.push({ qid: q.id, correct: isCorrect });
+  renderQuiz({ keepScroll: true, afterAnswer: true });
+}
+
+function handleNext() {
+  if (!session || !session.currentAnswered) return;
+  if (session.index >= session.queue.length - 1) {
+    finishSession();
+    return;
+  }
+  session.index++;
+  session.currentAnswered = false;
+  session.currentSelected = null;
+  session.currentCorrect = null;
+  renderQuiz();
+}
+
+function finishSession() {
+  if (!session) {
+    renderHome();
+    return;
+  }
+  if (session.mode === 'chapter') {
+    const chId = session.chapterId;
+    session = null;
+    renderChapterResult(chId);
+  } else {
+    session.finished = true;
+    renderWrongResult();
+  }
+}
+
+function chapterResultMarkup(chId) {
+  const ch = chapterById.get(chId);
+  const st = chapterStats(chId);
+  const wrong = wrongQuestions({ type: 'chapter', id: chId });
+  const rate = st.total ? Math.round(st.correct / st.total * 100) : 0;
+  const wrongItems = wrong.map(q => {
+    const a = state.answers[q.id];
+    const chosen = a ? q.options[a.selected] : '';
+    const correctOpt = q.options[q.answer];
+    return `
+      <div class="wrong-item">
+        <div class="wrong-item-top">
+          <span class="wrong-item-num">第 ${esc(q.number)} 题</span>
+          <span class="wrong-item-page">原书 P${esc(q.page)}</span>
+        </div>
+        <div class="wrong-item-stem">${esc(q.stem)}</div>
+        <div class="wrong-item-ans">
+          <span class="answer-chip wrong">你选 ${esc(a ? a.selected : '—')}${chosen ? ' · ' + esc(chosen) : ''}</span>
+          <span class="answer-chip right">答案 ${esc(q.answer)}${correctOpt ? ' · ' + esc(correctOpt) : ''}</span>
+        </div>
+      </div>`;
+  }).join('');
+  return `
+    ${topQuiz(ch.title, '练习结果')}
+    <main class="result">
+      <section class="result-hero">
+        <div class="result-ring" style="--p:${rate}" aria-label="正确率 ${rate}%">
+          <div class="result-ring-inner"><b>${rate}%</b><span>正确率</span></div>
+        </div>
+        <p class="result-kicker">CHAPTER COMPLETE</p>
+        <h1>${st.wrong === 0 ? '本章全部答对' : '本章练习完成'}</h1>
+        <p class="result-sub">${st.wrong === 0 ? '这一章的题都答对了，可以继续下一章。' : `还有 ${st.wrong} 道错题，重做一遍会把它们记得更牢。`}</p>
+        <div class="result-stats">
+          <div class="result-stat"><b>${st.total}</b><span>本章题数</span></div>
+          <div class="result-stat"><b>${st.correct}</b><span>答对</span></div>
+          <div class="result-stat"><b>${st.wrong}</b><span>答错</span></div>
+        </div>
+        <div class="result-actions">
+          ${st.wrong ? `<button type="button" class="btn btn-accent btn-wide" data-action="open-wrong" data-scope="chapter" data-chapter="${esc(chId)}">${svgIcon('flag', 18)} 重做本章错题 <span class="badge">${st.wrong}</span></button>` : ''}
+          <button type="button" class="btn ${st.wrong ? 'btn-ghost' : 'btn-primary'} btn-wide" data-action="restart-chapter" data-chapter="${esc(chId)}">${svgIcon('refresh', 18)} 重新练习本章</button>
+        </div>
+      </section>
+      ${wrong.length ? `
+      <section class="wrong-section" aria-label="本章错题">
+        <div class="wrong-head"><h2>本章错题</h2><span>${wrong.length} 题</span></div>
+        <div class="wrong-list">${wrongItems}</div>
+      </section>` : ''}
+      <div class="result-link-wrap">
+        <button type="button" class="result-link" data-action="home">${svgIcon('home', 15)} 返回首页</button>
+      </div>
+    </main>`;
+}
+
+function renderChapterResult(chId) {
+  viewName = 'result';
+  session = null;
+  document.getElementById('app').innerHTML = chapterResultMarkup(chId);
+  window.scrollTo(0, 0);
+}
+
+function renderWrongResult() {
+  viewName = 'wrong-result';
+  if (!session) {
+    renderHome();
+    return;
+  }
+  const total = session.queue.length;
+  const correctNow = session.results.filter(r => r.correct).length;
+  const remaining = wrongQuestions(session.scope);
+  const rate = total ? Math.round(correctNow / total * 100) : 0;
+  const isChapterScope = session.scope && session.scope.type === 'chapter';
+  const scopeTitle = isChapterScope && chapterById.has(session.scope.id) ? chapterById.get(session.scope.id).title : '错题集';
+  const title = remaining.length === 0 ? '错题全部清空' : '错题重做完成';
+  const sub = remaining.length === 0
+    ? '本次遇到的错题都已答对，错题集清空了。'
+    : `本次答对 ${correctNow} 题，错题集还剩 ${remaining.length} 题，再巩固一次吧。`;
+
+  const actions = remaining.length
+    ? `<button type="button" class="btn btn-accent btn-wide" data-action="retry-wrong">${svgIcon('refresh', 18)} 再练剩余错题 <span class="badge">${remaining.length}</span></button>`
+    : '';
+  const homeBtn = `<button type="button" class="btn ${remaining.length ? 'btn-ghost' : 'btn-primary'} btn-wide" data-action="home">${svgIcon('home', 18)} 返回首页</button>`;
+
+  document.getElementById('app').innerHTML = `
+    ${topQuiz(scopeTitle, '错题重做')}
+    <main class="result">
+      <section class="result-hero">
+        <div class="result-ring" style="--p:${rate}" aria-label="本次正确率 ${rate}%">
+          <div class="result-ring-inner"><b>${rate}%</b><span>本次正确率</span></div>
+        </div>
+        <p class="result-kicker">WRONG SET REVIEW</p>
+        <h1>${title}</h1>
+        <p class="result-sub">${sub}</p>
+        <div class="result-stats">
+          <div class="result-stat"><b>${total}</b><span>本次题数</span></div>
+          <div class="result-stat"><b>${correctNow}</b><span>本次答对</span></div>
+          <div class="result-stat"><b>${remaining.length}</b><span>剩余错题</span></div>
+        </div>
+        <div class="result-actions">${actions}${homeBtn}</div>
+      </section>
+      <div class="result-link-wrap">
+        <span class="result-link">${svgIcon('flag', 14)} 错题集会随着你的答题结果自动更新</span>
+      </div>
+    </main>`;
+  window.scrollTo(0, 0);
+}
+
+function handleClick(event) {
+  const target = event.target.closest('[data-action]');
+  if (!target || target.disabled) return;
+  const action = target.dataset.action;
+
+  if (action === 'open-chapter') {
+    const chId = target.dataset.chapter;
+    const st = chapterStats(chId);
+    if (st.complete) renderChapterResult(chId);
+    else startChapter(chId);
+    return;
+  }
+
+  if (action === 'answer') {
+    handleAnswer(target.dataset.option);
+    return;
+  }
+
+  if (action === 'next') {
+    handleNext();
+    return;
+  }
+
+  if (action === 'back') {
+    if (session && session.mode === 'chapter') {
+      state.lastChapter = session.chapterId;
+      persist();
+    }
+    renderHome();
+    return;
+  }
+
+  if (action === 'home') {
+    renderHome();
+    return;
+  }
+
+  if (action === 'continue') {
+    const resume = target.dataset.chapter || findResumeChapter();
+    if (resume) startChapter(resume);
+    return;
+  }
+
+  if (action === 'open-wrong') {
+    const scope = target.dataset.scope === 'chapter'
+      ? { type: 'chapter', id: target.dataset.chapter }
+      : { type: 'all' };
+    openWrongBook(scope);
+    return;
+  }
+
+  if (action === 'retry-wrong') {
+    if (session && session.scope) openWrongBook(session.scope);
+    return;
+  }
+
+  if (action === 'restart-chapter') {
+    const chId = target.dataset.chapter;
+    const ch = chapterById.get(chId);
+    if (!ch) return;
+    if (!window.confirm('重新练习本章会清除本章的作答记录，并按本次结果更新错题集。确定继续吗？')) return;
+    for (const q of chapterQuestions.get(chId) || []) delete state.answers[q.id];
+    persist();
+    startChapter(chId);
+    return;
+  }
+
+  if (action === 'reset-all') {
+    if (!window.confirm('确定清除全部答题记录吗？错题集也会一并清空。')) return;
+    state = defaultState();
+    persist();
+    renderHome();
+    showToast('已清除全部记录');
+    return;
+  }
+}
+
+function handleKeydown(event) {
+  if (viewName !== 'quiz' || !session) return;
+  if (event.metaKey || event.ctrlKey || event.altKey) return;
+  if (!session.currentAnswered && /^[a-eA-E]$/.test(event.key)) {
+    event.preventDefault();
+    handleAnswer(event.key.toUpperCase());
+    return;
+  }
+  if (session.currentAnswered && event.key === 'Enter') {
+    const active = document.activeElement;
+    if (active && active.dataset && active.dataset.action === 'next') return;
+    event.preventDefault();
+    handleNext();
+  }
+}
+
+document.getElementById('app').addEventListener('click', handleClick);
+document.addEventListener('keydown', handleKeydown);
+
+/* expose a small read-only hook for local verification */
+window.__quizDebug = {
+  get state() { return state; },
+  get session() { return session; },
+  get view() { return viewName; },
+  stats: overallStats,
+  chapterStats,
+  wrongQuestions
+};
+
+renderHome();
+</script>
+</body>
+</html>
